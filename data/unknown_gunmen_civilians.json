@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -44,6 +44,17 @@
       "title": "Four injured after unidentified assailants fire at police station in Pakistan - The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMGVIOWloeUV6MDBuZWpVaWhOOUZ1c3k4WENtTXpkYldoZ3RSd3VhRV92bFExc0MtU2N0QXlZSVJqR1hlMTNVTFE5dWFQNjBXdi11eExLOEI3SkduMGEwSjlXUkNrTE9pcHZVUV9jWUhURDZRM2FhZ0gyV0RMZWk5NFM5QzBfTENyLUxtZmxRbXlVWkxQT21McGNGYWdvUFM1cEFncy0tZVcySUpFb3cwZk0xQ0lHOVp5R0tTUmUySWloNTBqZ3FSY1dycjloWUZSdUhXV01TT2vSAd8BQVVfeXFMTXYzdUFmVktTLTNOS0lCX241azdWenNYVzRxM01wR09Bb3V6SURDdnRzV3d3b2I5VzVOYVVQczd3dDctTmtZS2oyMkRUc3A1VFpVeFQ2WG1iUTZraWttRzhIMElSMmxaczVubEVXUGlfVzRlWVljSTU2SUpSM0hudEJxMVFQNll4T3ltcVFSU3RYRjJKVUVqczUwYTd2c2RsZ1d0aGNTUHdiTFczMGtpd1JrbVBEUTB5cVI2TE80VEVUc3RJOHZQc09XbWlRY3JhQWVUVlFfREFHdlppUms3aw?oc=5",
       "domain": "The Hindu",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDFfWkdxdEJMNmpCYm1SVXQ1Vnh6T1UtLUMtYzcwODluMEdCWmc4U0RRQTQ2T1JNSF9iS0dMbW1zbS1BenBpRzJKMGVKcGc3ZF9ENWxOSXNOcC13NGJoT0traXU5eVJGYlc2OGw3anRzUEIwaV9JVjhuRFh3VDhIOFNpZnJNLWFSWER0Mmhkc3AxbktzVV9pSE9ZazlPVTlqZ3V0SHJlY1BpRXp3Xzktenp30gG4AUFVX3lxTE02cjMzc3R3TjlFWm9JdUR0bzJBeDFmTzAwcHBfckJ3Sm5sajBFZF95dTFpR1Q4UWVWR1RoNjNqUTdQcVVmQ3VRWFdYRjY2MGFTbFdTdU9RLVE2a04tRF9jc0liU2hvZjhrOHB0eGw5SFhXYThmUjhMVEtGZVR1bEVQS2laZVZSLXBSNWFPeW9IZWZKN01sMVRzcjNGNmpydURGeVdoZ2daaE9xa2lmRWU1bDlFelBSMTA?oc=5",
+      "date": "2023-06-25",
+      "name": null,
+      "location": null,
+      "title": "Sikh man shot dead by unknown gunmen in Pakistan’s Peshawar city; suspects arrested - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWDFfWkdxdEJMNmpCYm1SVXQ1Vnh6T1UtLUMtYzcwODluMEdCWmc4U0RRQTQ2T1JNSF9iS0dMbW1zbS1BenBpRzJKMGVKcGc3ZF9ENWxOSXNOcC13NGJoT0traXU5eVJGYlc2OGw3anRzUEIwaV9JVjhuRFh3VDhIOFNpZnJNLWFSWER0Mmhkc3AxbktzVV9pSE9ZazlPVTlqZ3V0SHJlY1BpRXp3Xzktenp30gG4AUFVX3lxTE02cjMzc3R3TjlFWm9JdUR0bzJBeDFmTzAwcHBfckJ3Sm5sajBFZF95dTFpR1Q4UWVWR1RoNjNqUTdQcVVmQ3VRWFdYRjY2MGFTbFdTdU9RLVE2a04tRF9jc0liU2hvZjhrOHB0eGw5SFhXYThmUjhMVEtGZVR1bEVQS2laZVZSLXBSNWFPeW9IZWZKN01sMVRzcjNGNmpydURGeVdoZ2daaE9xa2lmRWU1bDlFelBSMTA?oc=5",
+      "domain": "The Indian Express",
       "source_country": null,
       "language": "en"
     },
@@ -110,6 +121,28 @@
       "title": "Eight bus passengers killed by unknown gunmen in northern Pakistan - Amu TV",
       "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE5TNHhLM20ySW9Kcjc1YW10bzNQajFvd3h4UDlNN2UxMElKd0NzS2VjakJTOVZOai05?oc=5",
       "domain": "Amu TV",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlNVQWNmZEFQejVJNXlwN2xrbkx1ZUVBbzVxMXV3Qm1MU1JCNmYtUmx6b2pLRWM1TkdFclNndW9DY1g2ZDBwNXlrQmpTLVdtV01PdGFCOF82NGNRSm9GOHZEX2pwNGdKcWV0cU8tOXFmZmZqUGhKcEJOSEcwZFNTX1lmSWp2SERNakhXeWkzQUhpOFI1eS1HbA?oc=5",
+      "date": "2023-12-03",
+      "name": null,
+      "location": null,
+      "title": "Eight bus passengers killed by unknown gunmen in northern Pakistan - Ariana News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUlNVQWNmZEFQejVJNXlwN2xrbkx1ZUVBbzVxMXV3Qm1MU1JCNmYtUmx6b2pLRWM1TkdFclNndW9DY1g2ZDBwNXlrQmpTLVdtV01PdGFCOF82NGNRSm9GOHZEX2pwNGdKcWV0cU8tOXFmZmZqUGhKcEJOSEcwZFNTX1lmSWp2SERNakhXeWkzQUhpOFI1eS1HbA?oc=5",
+      "domain": "Ariana News",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3FoNjA2Q01BUEtrdzN5OVIxb0tXZ0k2Y0ZtUDZMXzVxYzJhSXZsLXlxYjZzdWc5Wk5JYW1iNU9QRjRiWjdNZlpScXk0a0FPUlZzUWdiYmQ4WDg5SHg0clJPZWFnWnRNMEZ3S05DajIzUnh2MXMydDVKTTNwX0toUDV3clVodnktbU0wRngzLVN4ek9mVUdGVTFmRG4?oc=5",
+      "date": "2023-12-05",
+      "name": null,
+      "location": null,
+      "title": "Eight bus passengers killed by unknown gunmen in northern Pakistan - The Fiji Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3FoNjA2Q01BUEtrdzN5OVIxb0tXZ0k2Y0ZtUDZMXzVxYzJhSXZsLXlxYjZzdWc5Wk5JYW1iNU9QRjRiWjdNZlpScXk0a0FPUlZzUWdiYmQ4WDg5SHg0clJPZWFnWnRNMEZ3S05DajIzUnh2MXMydDVKTTNwX0toUDV3clVodnktbU0wRngzLVN4ek9mVUdGVTFmRG4?oc=5",
+      "domain": "The Fiji Times",
       "source_country": null,
       "language": "en"
     },
@@ -396,6 +429,39 @@
       "title": "Unknown gunmen’ strike Hafiz Saeed’s close aide Sindhi in Pakistan; was behind Poonch-Rajouri attacks - The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZnRRN3ZScm1fQW5MRTdLaVFPd1A2d0FpM0t6NnUzWDdHeVM5VnloX2FJbUllWTVsYmFXOHZ1bGU4WjV0Z083cTk1c0FPSXhjMW15ZXA2cmd4d2lRTUg1N3pjSXpZWnY4bmVlVVJteTc5VzNZd0lfNVB1VExnSnBYcHB3a1hWd01tRUdRS1NON25oTmtQZ3EzR24zc0tLaGRqQXp1bzhidVJmNUFxaW5QbFZLZngwOGxNMEhMeWJ3VmtoQlk3Zmd4MzNmZE1SWEt5MWd3V2FySXB1ME8tTkJWMVhkRE81Q25scmo4dzd3?oc=5",
       "domain": "The Hindu",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0FXZDRfNVRYN3R0czV6NzNuajB1ZGJsU3E4UjFUeEV2N3VjUnNNTXd1SU1vbzRCTFdSejlQY1lYWDN5UVp4WmE4a0JPNUpKSnA2OWV6a3ZjVWlrY0tnZ3duY2JqQVdTUUJ6QTlNaHcxVU9WczJ1STJpQlRMNGxYT2t5R2pIOXFrNHVIb0poeFBwai1jb2FlVGVaY0JFQmNnXzVweG5HSdIBtAFBVV95cUxQUzV2Q0Q0R3RGLXQ5aUhfUWl1TmlHbkkxaGlVYVVNdTVGQTNwVkhCal9aNE03MUMyVE82WnFxQlVCRUo0em9RVlFZcERhRWhoNTlReFlXOVl0MUhQT2lPQzZUV2VNTWhKOVRwcmJlU2RjM19WZXdmbER6cjc0NHBhNFJTS2pfVWJhSDlmb1dtV3kwcmFET3NMZEVVdlczaWJZTXphc2FHUlhTYk1IbjlfN1EzRmk?oc=5",
+      "date": "2025-03-16",
+      "name": null,
+      "location": null,
+      "title": "Top LeT commander Zia-ur-Rehman shot dead in Pakistan - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU0FXZDRfNVRYN3R0czV6NzNuajB1ZGJsU3E4UjFUeEV2N3VjUnNNTXd1SU1vbzRCTFdSejlQY1lYWDN5UVp4WmE4a0JPNUpKSnA2OWV6a3ZjVWlrY0tnZ3duY2JqQVdTUUJ6QTlNaHcxVU9WczJ1STJpQlRMNGxYT2t5R2pIOXFrNHVIb0poeFBwai1jb2FlVGVaY0JFQmNnXzVweG5HSdIBtAFBVV95cUxQUzV2Q0Q0R3RGLXQ5aUhfUWl1TmlHbkkxaGlVYVVNdTVGQTNwVkhCal9aNE03MUMyVE82WnFxQlVCRUo0em9RVlFZcERhRWhoNTlReFlXOVl0MUhQT2lPQzZUV2VNTWhKOVRwcmJlU2RjM19WZXdmbER6cjc0NHBhNFJTS2pfVWJhSDlmb1dtV3kwcmFET3NMZEVVdlczaWJZTXphc2FHUlhTYk1IbjlfN1EzRmk?oc=5",
+      "domain": "The New Indian Express",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWjZtazRpVTNhbGJnY1pkQUFIM3ZhNks0TVBCU24zMTN6bzlHZzdjTVpxNzZoOVRxV25VODFmUHlJNERlbmljQ0ZEVXl3di1kcEJmbGFPUkdkNHBBU1lrbjJpUXllZzF2c3Z5LW5LaEtDakFHbUpQQVFaV0xyY2lMV3NzcXp5dUxSbHFWYU1pbHBJYnpxV0ZSZVJBNno3VjUzZTRXVVBrVWRlMl9ZUkJTUnYyREVPcWhyemJQcnFOWmw4bnNyM3E2ZGZ4TGdYVlFuSVZvczhiUEZBc0J3dGJtYTJJWW5PZ9IB6wFBVV95cUxPWlhYTG4xNUg1NHhqd1JxUjAzNi1aVHVrUTFqSHdzSzQ2WVl6NFF4djVVc3VKT1ZRbTJmUy1JMFFzOHVZRFFLbTg4ekt4V3RKRDEyRDIzRHZGaWdhSVBBSWp4RUxFSWVaV3hSNjlTWU4wcXlKQzVZNmVYcDlEekdPZFA2UmpFUDFaM1A5ZDRFbGYyeTd3THN3NllnVUpUcE5HcHV4bjJLRUd5ekZuQllvWWlqSXBaX2dKYVVkbDcxTEpvWXFvTTRUeTEwSC1pTXhaQVh4ZHlqeS1IVHlQSzZfYm4tbnFpd043VFpn?oc=5",
+      "date": "2025-03-17",
+      "name": null,
+      "location": null,
+      "title": "How list of India’s enemies killed in Pakistan is getting longer - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWjZtazRpVTNhbGJnY1pkQUFIM3ZhNks0TVBCU24zMTN6bzlHZzdjTVpxNzZoOVRxV25VODFmUHlJNERlbmljQ0ZEVXl3di1kcEJmbGFPUkdkNHBBU1lrbjJpUXllZzF2c3Z5LW5LaEtDakFHbUpQQVFaV0xyY2lMV3NzcXp5dUxSbHFWYU1pbHBJYnpxV0ZSZVJBNno3VjUzZTRXVVBrVWRlMl9ZUkJTUnYyREVPcWhyemJQcnFOWmw4bnNyM3E2ZGZ4TGdYVlFuSVZvczhiUEZBc0J3dGJtYTJJWW5PZ9IB6wFBVV95cUxPWlhYTG4xNUg1NHhqd1JxUjAzNi1aVHVrUTFqSHdzSzQ2WVl6NFF4djVVc3VKT1ZRbTJmUy1JMFFzOHVZRFFLbTg4ekt4V3RKRDEyRDIzRHZGaWdhSVBBSWp4RUxFSWVaV3hSNjlTWU4wcXlKQzVZNmVYcDlEekdPZFA2UmpFUDFaM1A5ZDRFbGYyeTd3THN3NllnVUpUcE5HcHV4bjJLRUd5ekZuQllvWWlqSXBaX2dKYVVkbDcxTEpvWXFvTTRUeTEwSC1pTXhaQVh4ZHlqeS1IVHlQSzZfYm4tbnFpd043VFpn?oc=5",
+      "domain": "The Times of India",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaU5hNEFmQWR0dXZ4QkhYY3hnN3VWeWgxcTVlY0tka0RSTTFzMndVNEtmUVdBZVU2SUpnY0xtQlNmT3BRZDR5Qlg1T1dfX3BmR1V6RGt5S3hkb2lPeHlLcGF3aHFLeXhvRkh0dnE0eGNHUjNxVnF3R3BJcy16Vk1lOGx3NG94T2szaGxvMGZjTk50TTNXblRUSmZpNGdWVDhoNzBIUVpDRWpuYTFuMV9pODE0dkpvLXBDeWlLMm96TGkzNlVwcXREX2pWTldtd03SAdQBQVVfeXFMTkVzZENaUkhPLXF4SWdHZmwweXA2eVV5cjBaRy1TcDZCSkJWdnFqekFGeDdqN1BMTnc2ZUhtQjdrRFR6Q0N5ejlxNUlGOU12RHV2ZW5HMnZkWGlGbTZtdWpCeDY1TDI4UDZFZmNGaWFvYUJoM1hMRFAxZzFsenpKN2V6V1AtbGZwUEtUVV9zNzZnekpPQUlza0c0cWJZd0hudk5BTmxfcERacjMxLUpxUWdGZmxjcU1WUkNMbWpHclhUWDhCTGFxNTJ6NHJYRzZlOTN0MFI?oc=5",
+      "date": "2025-03-17",
+      "name": null,
+      "location": null,
+      "title": "LeT ultra Abu Qatal, brain behind J&K attacks, killed in Pak - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaU5hNEFmQWR0dXZ4QkhYY3hnN3VWeWgxcTVlY0tka0RSTTFzMndVNEtmUVdBZVU2SUpnY0xtQlNmT3BRZDR5Qlg1T1dfX3BmR1V6RGt5S3hkb2lPeHlLcGF3aHFLeXhvRkh0dnE0eGNHUjNxVnF3R3BJcy16Vk1lOGx3NG94T2szaGxvMGZjTk50TTNXblRUSmZpNGdWVDhoNzBIUVpDRWpuYTFuMV9pODE0dkpvLXBDeWlLMm96TGkzNlVwcXREX2pWTldtd03SAdQBQVVfeXFMTkVzZENaUkhPLXF4SWdHZmwweXA2eVV5cjBaRy1TcDZCSkJWdnFqekFGeDdqN1BMTnc2ZUhtQjdrRFR6Q0N5ejlxNUlGOU12RHV2ZW5HMnZkWGlGbTZtdWpCeDY1TDI4UDZFZmNGaWFvYUJoM1hMRFAxZzFsenpKN2V6V1AtbGZwUEtUVV9zNzZnekpPQUlza0c0cWJZd0hudk5BTmxfcERacjMxLUpxUWdGZmxjcU1WUkNMbWpHclhUWDhCTGFxNTJ6NHJYRzZlOTN0MFI?oc=5",
+      "domain": "The Times of India",
       "source_country": null,
       "language": "en"
     },
