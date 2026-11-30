@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -44,6 +44,17 @@
       "title": "Four injured after unidentified assailants fire at police station in Pakistan - The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMGVIOWloeUV6MDBuZWpVaWhOOUZ1c3k4WENtTXpkYldoZ3RSd3VhRV92bFExc0MtU2N0QXlZSVJqR1hlMTNVTFE5dWFQNjBXdi11eExLOEI3SkduMGEwSjlXUkNrTE9pcHZVUV9jWUhURDZRM2FhZ0gyV0RMZWk5NFM5QzBfTENyLUxtZmxRbXlVWkxQT21McGNGYWdvUFM1cEFncy0tZVcySUpFb3cwZk0xQ0lHOVp5R0tTUmUySWloNTBqZ3FSY1dycjloWUZSdUhXV01TT2vSAd8BQVVfeXFMTXYzdUFmVktTLTNOS0lCX241azdWenNYVzRxM01wR09Bb3V6SURDdnRzV3d3b2I5VzVOYVVQczd3dDctTmtZS2oyMkRUc3A1VFpVeFQ2WG1iUTZraWttRzhIMElSMmxaczVubEVXUGlfVzRlWVljSTU2SUpSM0hudEJxMVFQNll4T3ltcVFSU3RYRjJKVUVqczUwYTd2c2RsZ1d0aGNTUHdiTFczMGtpd1JrbVBEUTB5cVI2TE80VEVUc3RJOHZQc09XbWlRY3JhQWVUVlFfREFHdlppUms3aw?oc=5",
       "domain": "The Hindu",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVk5SkJrV19RZTlnaFdVbmpmVWg1ZkItaXM2Y29VYlRPR2kwNndhWmNWSmpvdEVXTXo3eTB1ZUtTc09IZVptYncwTFYxWW9RaUhDbENkTU5xZnMwOXJ1LS1GcmlTeUlPZTJMdGpvSnQxY0dNYk1MOUxvMDVKSlFxUXg1SERhTjd0dFZnLUdKVk9LNjFtaFBvekVYYWRXY1Bmd29pcUp2UXh5OGFEd0xMdkZPdjVQQmIydXcwLVAzYUV2cGQxTjFGWURTc1pOVjc1b1hWRQ?oc=5",
+      "date": "2023-04-17",
+      "name": null,
+      "location": null,
+      "title": "Pak: PTI candidate escapes unhurt in gun attack carried out by unidentified assailants - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZVk5SkJrV19RZTlnaFdVbmpmVWg1ZkItaXM2Y29VYlRPR2kwNndhWmNWSmpvdEVXTXo3eTB1ZUtTc09IZVptYncwTFYxWW9RaUhDbENkTU5xZnMwOXJ1LS1GcmlTeUlPZTJMdGpvSnQxY0dNYk1MOUxvMDVKSlFxUXg1SERhTjd0dFZnLUdKVk9LNjFtaFBvekVYYWRXY1Bmd29pcUp2UXh5OGFEd0xMdkZPdjVQQmIydXcwLVAzYUV2cGQxTjFGWURTc1pOVjc1b1hWRQ?oc=5",
+      "domain": "ANI News",
       "source_country": null,
       "language": "en"
     },
@@ -2190,6 +2201,17 @@
       "url": "https://tribune.com.pk/story/2642428/sho-martyred-in-firing-incident-in-dera-ismail-khan",
       "domain": "Express Tribune",
       "source_country": "Pakistan",
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVZxc2x0ZWhhRFhJaU1QRVY2VTBUUjluN0ZLbkRJcEdtcFVBbmdqYUNkX2ZNUVVFVUw4MjBiYkQxU3p6Wkt4c2t2a204RHN5RTY3NUg5RGJ2VGF6QlVLVklpVUF3OUtrY1I2SGx2WFJSU0c5U1lwejQyNDJreVFUaWhHOEc1dV9CUmR6WmlSVXRhMHV3Rm5EMlhscm9QN3pHejBLQWhQQWp5TkNKOEZ0SzNFN1pvRlJfV0ljb2xmQjg?oc=5",
+      "date": "2026-11-30",
+      "name": null,
+      "location": null,
+      "title": "Pakistan: 11 coal miners abducted and shot dead by unidentified assailants in Balochistan Province - News On AIR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVZxc2x0ZWhhRFhJaU1QRVY2VTBUUjluN0ZLbkRJcEdtcFVBbmdqYUNkX2ZNUVVFVUw4MjBiYkQxU3p6Wkt4c2t2a204RHN5RTY3NUg5RGJ2VGF6QlVLVklpVUF3OUtrY1I2SGx2WFJSU0c5U1lwejQyNDJreVFUaWhHOEc1dV9CUmR6WmlSVXRhMHV3Rm5EMlhscm9QN3pHejBLQWhQQWp5TkNKOEZ0SzNFN1pvRlJfV0ljb2xmQjg?oc=5",
+      "domain": "News On AIR",
+      "source_country": null,
       "language": "en"
     }
   ]

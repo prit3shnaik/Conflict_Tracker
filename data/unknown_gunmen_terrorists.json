@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -164,6 +164,17 @@
       "location": null,
       "title": "Key Lashkar operative behind terror strikes in India shot dead in Pakistan - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORG52aHVLcW03N00yMkkwWVNFeXZ4UlRFaURMb01tZGduZmJPMHdlbXVCNjlLb1ZzdTFueFpaTXY4SUNpQnpkakNmYVM2QW5RWGVQcnJ5RjJpOG9yblY0MWFZcGtxVk5zQVFUY19KZVdPRm81U21kaTFlRTNPNDF6UXhZT3c4MkdFRlQyTzRVQkYzeS1wZVNEZHl0Rks3Z201d21kcFpSbVoxWTB3UmRfcmpuMUhCRm1VSzFKMUViTFpUV1JpWFNtOGk1enBpa1RhbnRXRm05cVhUd9IB3wFBVV95cUxOWDRmRl8tRVJUZ1c0TWdMNTQ4MWliMk9Kd0tVa2lhUzRyelVuN3E0eDNDMFNHUm9RNE9Kb2VCWUVYbGNsU1JMaGN4a0RFeGFqaEhTNUNUYjFhRFpvWDF5ZFRDOURiMDlFN0t1SjNoRGhWTmZUN0hMVjNfQk5rZjBvMXEwV1JSc3FjcWFoUjd4YU1XMTRoYm1ZR0tnNldxODVsRTZqTnlSRGVEa1REdm8zbExYT0NGbXFOREZmeUl4LThFeTdEZmp1bVVZelczMlhFeE43Nk8ydTBCb215SHU0?oc=5",
+      "domain": "The Times of India",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWnZ5cFZUcmptY2dRR004Qm83U2FLMzFJel9zNy15aWJ1Z3EzQWJFQTNKWEF1R25GSHM2Mm4xQkpFRTZkcE9CVHZ3cjIxSFNOdkpqcHV6RjBCa3NHbDNRc3NjV3Q2SWF1MjB5WVNLZlZOMS02TlZvS1BVN1prWVBqVjVJSVpFLWEwLU1tM3hJZWczS0dlRW5scDZzaTlXMTFVblNiRlk1Zk4taWdiZmNmWXZsOGxya2lORHBRZ3Iwak5pVEhIZUZYMXZ4aDd4S0J5VFRvRG56MGZZVWhsLS0zMjlGbmtSWDZiTnJVUDBJVjVMektocmxpcHpBaXJqR3ozeHlFTXBHakdSNFVQQVo3SkVkNWVObmxFdjR0UXVMYy1MVXQyQ2JHa0Q0NU5uYjRqdkRXQjdmbzBHdnNHSWl5QUtn0gHHAkFVX3lxTE9nbHlMMlo2UjVOd0pLUkluZmNnVEZHM0h5NE5zdTl3YkJENWhwRTdLdUptMzIwNUtoZ2hfX2dCQjlVSTA3aHNLamdVXzc3Yk1iUlVyUS1RZTVyNERFWlJVcWlrN0g3bTE0aXpIeExOdTI3UEwzVngyVFRVVXlCbDBGS1dIaEFKVmZMZ1BzUTBCZzhrZFlCeUlJS2k1VDdJVEd6bTFkZFBZbGwtTElDTXIxcUhxVnRwUjR6NDlfd2MyNm5Ka05PVDNJbkl6SzZCT3Bad0J6Y3NZRi14a0MzaEpLTTU4T21MMTlBUnJxVVc5bXlaN1VjRkpYdS1nM1VYeDd3YkwwUDBmNXp3aWR0cGhwakZmdDVsSF9Yb1NNY002Z2FPazNSSWtCOUxrbGt4LUh1T1pwNGlRd2ozTGtBNTFXM2lWVU9KVQ?oc=5",
+      "date": "2025-05-19",
+      "name": null,
+      "location": null,
+      "title": "Top LeT terrorist Abu Saiullah, behind 3 major attacks on India, eliminated in Pakistan's Sindh - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOWnZ5cFZUcmptY2dRR004Qm83U2FLMzFJel9zNy15aWJ1Z3EzQWJFQTNKWEF1R25GSHM2Mm4xQkpFRTZkcE9CVHZ3cjIxSFNOdkpqcHV6RjBCa3NHbDNRc3NjV3Q2SWF1MjB5WVNLZlZOMS02TlZvS1BVN1prWVBqVjVJSVpFLWEwLU1tM3hJZWczS0dlRW5scDZzaTlXMTFVblNiRlk1Zk4taWdiZmNmWXZsOGxya2lORHBRZ3Iwak5pVEhIZUZYMXZ4aDd4S0J5VFRvRG56MGZZVWhsLS0zMjlGbmtSWDZiTnJVUDBJVjVMektocmxpcHpBaXJqR3ozeHlFTXBHakdSNFVQQVo3SkVkNWVObmxFdjR0UXVMYy1MVXQyQ2JHa0Q0NU5uYjRqdkRXQjdmbzBHdnNHSWl5QUtn0gHHAkFVX3lxTE9nbHlMMlo2UjVOd0pLUkluZmNnVEZHM0h5NE5zdTl3YkJENWhwRTdLdUptMzIwNUtoZ2hfX2dCQjlVSTA3aHNLamdVXzc3Yk1iUlVyUS1RZTVyNERFWlJVcWlrN0g3bTE0aXpIeExOdTI3UEwzVngyVFRVVXlCbDBGS1dIaEFKVmZMZ1BzUTBCZzhrZFlCeUlJS2k1VDdJVEd6bTFkZFBZbGwtTElDTXIxcUhxVnRwUjR6NDlfd2MyNm5Ka05PVDNJbkl6SzZCT3Bad0J6Y3NZRi14a0MzaEpLTTU4T21MMTlBUnJxVVc5bXlaN1VjRkpYdS1nM1VYeDd3YkwwUDBmNXp3aWR0cGhwakZmdDVsSF9Yb1NNY002Z2FPazNSSWtCOUxrbGt4LUh1T1pwNGlRd2ozTGtBNTFXM2lWVU9KVQ?oc=5",
       "domain": "The Times of India",
       "source_country": null,
       "language": "en"
