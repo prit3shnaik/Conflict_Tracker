@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2211,6 +2211,28 @@
       "title": "Pakistan: 11 coal miners abducted and shot dead by unidentified assailants in Balochistan Province - News On AIR",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcVZxc2x0ZWhhRFhJaU1QRVY2VTBUUjluN0ZLbkRJcEdtcFVBbmdqYUNkX2ZNUVVFVUw4MjBiYkQxU3p6Wkt4c2t2a204RHN5RTY3NUg5RGJ2VGF6QlVLVklpVUF3OUtrY1I2SGx2WFJSU0c5U1lwejQyNDJreVFUaWhHOEc1dV9CUmR6WmlSVXRhMHV3Rm5EMlhscm9QN3pHejBLQWhQQWp5TkNKOEZ0SzNFN1pvRlJfV0ljb2xmQjg?oc=5",
       "domain": "News On AIR",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTRlWW8yWWlDeFBaNTR3X3RGMnRwUjdaV2J6NDZLRjJzR3d3XzRBMzlCVF91ZWZMYkdNRFQ5cFJ6RklteGhPRUhyX1pndDFIZFhLbURfVkJRNEt2UWJab3gxeDFndEdrYkEyN0NXaHJ4c1lfclFTTWQ0THRaRlMxbTZGNUV3cXRfUnVIbWJSM2I2VGlZVVFQRFdUMTh4TTJBbnBzVWlIbmQ3NWJhZUduOUlhbnN2MnhybzhGVXp1aw?oc=5",
+      "date": "2026-11-30",
+      "name": null,
+      "location": null,
+      "title": "Unidentified gunmen abduct and kill 11 coal mine workers in Balochistan’s Kohlu district - Daily Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObTRlWW8yWWlDeFBaNTR3X3RGMnRwUjdaV2J6NDZLRjJzR3d3XzRBMzlCVF91ZWZMYkdNRFQ5cFJ6RklteGhPRUhyX1pndDFIZFhLbURfVkJRNEt2UWJab3gxeDFndEdrYkEyN0NXaHJ4c1lfclFTTWQ0THRaRlMxbTZGNUV3cXRfUnVIbWJSM2I2VGlZVVFQRFdUMTh4TTJBbnBzVWlIbmQ3NWJhZUduOUlhbnN2MnhybzhGVXp1aw?oc=5",
+      "domain": "Daily Times",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUt1VFdfaEk2VzZxajQ4R0R2M1ZBX0QtaUs1Qm9zbTRDVnlnUkdjMVgxeVhQUnQya2ZlZFdoZkxTZ3ZpSmVscGFKV2ZlNEw3elZnMlR5QW5sQkVOR21yMk5TZDNTcjNHbWFuVnhPbnFQM3BLU3o4M3FsZFdRYUVtLThqc2RmRTZjTGxaaGtlYS1MNjZsOHhidzVpWV8yT1NJLWxMMVpvbXVWOWhW?oc=5",
+      "date": "2026-11-30",
+      "name": null,
+      "location": null,
+      "title": "11 coal miners kidnapped and killed by gunmen in Pakistan's Balochistan - Eastern Mirror",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUt1VFdfaEk2VzZxajQ4R0R2M1ZBX0QtaUs1Qm9zbTRDVnlnUkdjMVgxeVhQUnQya2ZlZFdoZkxTZ3ZpSmVscGFKV2ZlNEw3elZnMlR5QW5sQkVOR21yMk5TZDNTcjNHbWFuVnhPbnFQM3BLU3o4M3FsZFdRYUVtLThqc2RmRTZjTGxaaGtlYS1MNjZsOHhidzVpWV8yT1NJLWxMMVpvbXVWOWhW?oc=5",
+      "domain": "Eastern Mirror",
       "source_country": null,
       "language": "en"
     }
