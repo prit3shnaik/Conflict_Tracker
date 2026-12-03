@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2167,6 +2167,17 @@
       "title": "Pak Shifts Hafiz Saeed, Masood Azhar To New Hideouts Due To Fear Of Indian Strikes, Unknown Gunmen: Report - ABP Live English",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDdXRkJDMUJWUXhUaUo0Qm5aVHVNeHh6dmd2eUlMdzJZelRoQUVwZGVfU2IwcE51LWdCbl9lYkpqOWJNTldJdE1tUXpwbkFXem1WbzdzdXN5MjdFTUFjamUyT1hnOVp3VEY4OTQtTTlSMmpNR0p6b3J1b0ZsWVotOURrbExkeS1UUjJUdjRySXk4SEVFRHp0LV9WbHJhZzJ5alNseWNja2JhWTYyNVhfSVVPcmxmZXF5alcxWlJTZHlybDA2TTRPMHJZYU9Xa3N1T1HSAdcBQVVfeXFMTVhRbGx3eXM2SE9OS2w1bXR4bl82LVZ4WXU0WnpreUsxSlcySFY5eFU5Yk9xbDVwRXpxZEFCX3ViOFVyLTBTb0ZzT0ttczN6QjVVZTk1clp5a0pmMmhDeU9HbDdVYXczZm9uRTNULWI2eG1QRHRqM1A4QnFxdFEwZnNrZG9zUnBVa0RuRER4YWc3TkJlTjJua2xQdy1UZkNFU1lFdGVVUEdXYncySHl2MWtHVW9fcnllNzJYc0h4ckFUN3B6azlkUjFOUklxLXpPMkdRa21tYlk?oc=5",
       "domain": "ABP Live English",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczUxUmsyUHdRUjVnemNZVGQ2dm01eDJPVkxuZDlwZDdnRjd0R0ZNU2hmbDlUNl9QRTNYcjE2UVZDN20tMzRBQ0RnYTMyVFc3aU9QakYzUjZ1MnFYZ05BdmxLTnpSVEFfSWxRNldpTFFqZUNEWWoxZExjclhmRXRmTzZEaFAzcWpYaDJpeU9VdHN3ZnpZVWpUalNOb0RJdGIyUkg4M3ZET25xRHNVMWgwSm4waDVjakw4dm5sZXdWOU5PZnBBcTR6S1JrdkZ0eHh0TE0wa2lTbEVjaDA?oc=5",
+      "date": "2026-11-15",
+      "name": null,
+      "location": null,
+      "title": "Amid 'unknown gunmen' fear, terror masterminds Hafiz Saeed, Masood Azhar moved to safe houses in Pak - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczUxUmsyUHdRUjVnemNZVGQ2dm01eDJPVkxuZDlwZDdnRjd0R0ZNU2hmbDlUNl9QRTNYcjE2UVZDN20tMzRBQ0RnYTMyVFc3aU9QakYzUjZ1MnFYZ05BdmxLTnpSVEFfSWxRNldpTFFqZUNEWWoxZExjclhmRXRmTzZEaFAzcWpYaDJpeU9VdHN3ZnpZVWpUalNOb0RJdGIyUkg4M3ZET25xRHNVMWgwSm4waDVjakw4dm5sZXdWOU5PZnBBcTR6S1JrdkZ0eHh0TE0wa2lTbEVjaDA?oc=5",
+      "domain": "Inshorts",
       "source_country": null,
       "language": "en"
     },
