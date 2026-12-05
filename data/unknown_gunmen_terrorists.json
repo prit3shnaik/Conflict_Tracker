@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -66,6 +66,17 @@
       "title": "India’s most wanted Lashkar terrorist Abu Hanzala gunned down by 'unknown gunmen' in Pakistan's Karachi - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU2o0ODQtZXF0cVJnWS1uZThSNEt6aEtzWkVjOUZkNkZEOU5jZGh4dGpHQnFlcWxFeXVuclVza1hSUldwVU5jeXh6V1VyeGdKaDgzWENsbUQ5d0ZtSllWSmh6MzI3Yk45YU8yUE5jSzVnZWtHNGxoeUpOYkVGclpka0h1N3lTaFNhcFhaeFhMUTFkZG9fYllUWmRRQUNlRGZDRHdWN3pHajhxMHFCYUhBaFk3LWprYUlEZEFhZ2FtVE95MTlWRVRzWWFQWU1kMFA2UU8taS1TWmp3NWxnMmhzbWxhZFl6VUhvNVY2b09DOGdtX1dWX09mcm9ZdHM1VlM40gGGAkFVX3lxTFBBNnhjN0xuMlBWajZ4MTh3UEVOS3J0WWU1eF92MVNHREN4eFpvTllwTXZTek05emtUY0VCdUxOYTBqdllHVGp4UFp4MGE2d1hiS0hLZ2dZbk9QNC1hOHFlTVdUSkx1TjNuNlo4U2JiWDNrR1VIc1lTbmtyeVhWdFlrLVNvQlFDUEFVUmtDY1J3LXR6ekltUXRobEVnNTNOcDg1cjFTSmdYUGcyTzJURDZyTlVYZUFZd2t5bVpySHFtZnljNjVYT0R3SzlrSjdtXy1oVjNKbk1jWmpuYzBuVFRFWDU4Ry1JR0pUUTUydkFnaUhZV00xdzlkYjlRQmFTVHV1Um9lY2c?oc=5",
       "domain": "The Times of India",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPektELWxTOXBwbmRrU3BWZjBQQ0UtM0h5WURlb3liaW9YenRkVXgyaDVPRVNYVDV3TURwM2VSb0pqb1Y5VFFxM3lUajNoNENUc0VscVFJRGpPdTFXYWw4WTBERkV6RGVaMC1HR2o4RE5WcHA2NGVBWHJGN3hSNVRtcHp4NkJvMjlJa2MzRUdOdDVFN01JQ1NzTldhcksxZ2xDNlc2X3JZWmktNWJ6UXBqSlg1NVJERDEt0gG-AUFVX3lxTE5kMDBCbnd5emZodW5LN21jZ1dNUTBvRG52eEdtVlVwd1luOUJiMHhYb2hhQndib1hpWnRqaHdBenIzSVVyS0lBdXNtaHRMc0RqdGZkUjJJS2c5RG1WcVR6cmpuc19ucFgwUXZDVWEwbEl6dzVKeU1fUnNxeU85ckFTWkprZURKdTFVRnlnTVFqZUVybkJuRGpKVERRVDVWbmdEM0pGbEgtMHZfM0V2UFUyUS1LRE5rOEs4QXBSR3c?oc=5",
+      "date": "2023-12-07",
+      "name": null,
+      "location": null,
+      "title": "'Those who are wanted...': India on terrorists killed by 'unknown gunmen' in Pak - India Today",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPektELWxTOXBwbmRrU3BWZjBQQ0UtM0h5WURlb3liaW9YenRkVXgyaDVPRVNYVDV3TURwM2VSb0pqb1Y5VFFxM3lUajNoNENUc0VscVFJRGpPdTFXYWw4WTBERkV6RGVaMC1HR2o4RE5WcHA2NGVBWHJGN3hSNVRtcHp4NkJvMjlJa2MzRUdOdDVFN01JQ1NzTldhcksxZ2xDNlc2X3JZWmktNWJ6UXBqSlg1NVJERDEt0gG-AUFVX3lxTE5kMDBCbnd5emZodW5LN21jZ1dNUTBvRG52eEdtVlVwd1luOUJiMHhYb2hhQndib1hpWnRqaHdBenIzSVVyS0lBdXNtaHRMc0RqdGZkUjJJS2c5RG1WcVR6cmpuc19ucFgwUXZDVWEwbEl6dzVKeU1fUnNxeU85ckFTWkprZURKdTFVRnlnTVFqZUVybkJuRGpKVERRVDVWbmdEM0pGbEgtMHZfM0V2UFUyUS1LRE5rOEs4QXBSR3c?oc=5",
+      "domain": "India Today",
       "source_country": null,
       "language": "en"
     },
