@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -312,6 +312,17 @@
       "language": "en"
     },
     {
+      "event_id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3RXZnhPdE1LVHFWYXRSVzM5eGhIY2x2NDhvNlljZ08tUVROSUtpY0VqaGsxWlRGaGRTOUJuenZ5aGhEdi04bkxwRVZFdm5xQkxCWUdBV1Q1NjNLME15ZWFaLXZGOFdxbmZPZERLN2ZLcE1rTURZM09oSUl2NmxQWFhCNXhFdGxDZENFS2xfcWlKcm840gGiAUFVX3lxTFBvaWg3QUJaMnVSLUJzYlF0YUJOOTlyWUt0TlZSMDVPU0pya2tIOTdVcUF3OGswWGV4X3poTl9sLVFNXzVBSTUtZTM1UTQ2S2ZBWDF1QktoTl9wVEhjSm5TR3FoZ3VqUzFjUUZfWWxaYjFoSXZPbmtfb2RuWVpMZWYtYmpMMlg4ZTR2VXFjc2FTT1hDRkZSbFgyajJUNlR0clBfUQ?oc=5",
+      "date": "2026-04-16",
+      "name": null,
+      "location": null,
+      "title": "Lashkar-e-Taiba Terrorist Amir Hamza Shot by Unknown Gunmen in Lahore - NewsGram",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3RXZnhPdE1LVHFWYXRSVzM5eGhIY2x2NDhvNlljZ08tUVROSUtpY0VqaGsxWlRGaGRTOUJuenZ5aGhEdi04bkxwRVZFdm5xQkxCWUdBV1Q1NjNLME15ZWFaLXZGOFdxbmZPZERLN2ZLcE1rTURZM09oSUl2NmxQWFhCNXhFdGxDZENFS2xfcWlKcm840gGiAUFVX3lxTFBvaWg3QUJaMnVSLUJzYlF0YUJOOTlyWUt0TlZSMDVPU0pya2tIOTdVcUF3OGswWGV4X3poTl9sLVFNXzVBSTUtZTM1UTQ2S2ZBWDF1QktoTl9wVEhjSm5TR3FoZ3VqUzFjUUZfWWxaYjFoSXZPbmtfb2RuWVpMZWYtYmpMMlg4ZTR2VXFjc2FTT1hDRkZSbFgyajJUNlR0clBfUQ?oc=5",
+      "domain": "NewsGram",
+      "source_country": null,
+      "language": "en"
+    },
+    {
       "event_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkp4WVdhVnFnOU0zb2FoZlp5MzV5WUl2WVpaLVhVTXN5UExFVUVpZlBjVjlWUjRubW9rRmZCMmlPNEVsUkJ5d0pfYy05a29oS3hzeXRfUklvNnRqd3hjWTJJMnJRV0tDUkRuUjBaNkVJY21yVWdRdzJrd1dyZEt0M2YtVkNZUEtWUXR0S3M3WmNkVDlnMGFiNWtfZEJTQ2Q4b042VE1aaXZoXzRwQjhMSWRQUThVY2lwUEHSAcABQVVfeXFMTWxyeUljTGZWV3phdnRqeHVRME5FOUtTOXpidk1ONlVmdzg5UTV2SnBpeHVza3VQYkVDbTY3SEUydVJTV0Z3bEdHUlNVdXNZSEVjcy1FazQ0dU5mN29Wb2ZMOEtKdmNJNkhVZjlxUHVsd3ZySGxiSi1zb2JFUkNmUjVDMHVUM1p2X09GejlfWEgxaVptY21aV0N6RWhNdDVfWnVTOTN4RHpMYjJOUDJlSkxOczB1dVBmNzc4NVlXa1RE?oc=5",
       "date": "2026-04-17",
       "name": null,
@@ -341,6 +352,17 @@
       "title": "Unknown Gunmen Attacks Expose Internal Terror Power Struggle Inside Pakistan Networks Watch here ⏬| Nalin Mehta https://lnkd.in/dV3vpG-2 - LinkedIn",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU1Q3blNoSGRqN0NKbTNDUnQ2SzlEeGdiUEZoaWZrUW1LZThsSFJ6Z19pYkgzMG1WWmpDVFJFQS0xWTJGMFRlNjRLVm9fUzV3LUFXT2tGNWpnMno1V0d6czBGODlZTnFXS0xoVzBQU3M3alAtOTNNemlsZUdEY3h1VzY1ZUNoSTNzc040amdQTHVyTW4zekVlUV9DVU05eFdOUG9VRzg2R1QxbWFJNHVJRU1Kd3dMeVJVVTFsTXppRVA?oc=5",
       "domain": "LinkedIn",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2RqaUswZEZEMENtMXhaZzFHNnVxS092V2RLamJXbUdRaFkwMHNyTGVCM3pEMGVpcEdZVFgwVklXZFoySVNROFZHQXVLVG96d3BEcGpFT2pzUnFvSmNyX1RQV3hZQ1RNcGtzZWZqOXk3WWc5eTMxSXYzNjU4dWhFOGktbmk0b2VVLWM2SXVfVVlLTjhGckhXNGlXOW5ETHo2MUhWLTM2cjE4OURwTUcxTDNFWE41ai1JSGRVSWluN3JFcmk5eDhObnhpc3ltaWlQMENIRE5n?oc=5",
+      "date": "2026-04-26",
+      "name": null,
+      "location": null,
+      "title": "Lashkar Terrorist Commander Sheikh Yousuf Afridi Killed By Unidentified Gunmen In Khyber Pakhtunkhwa Pakistan - The Logical Indian",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2RqaUswZEZEMENtMXhaZzFHNnVxS092V2RLamJXbUdRaFkwMHNyTGVCM3pEMGVpcEdZVFgwVklXZFoySVNROFZHQXVLVG96d3BEcGpFT2pzUnFvSmNyX1RQV3hZQ1RNcGtzZWZqOXk3WWc5eTMxSXYzNjU4dWhFOGktbmk0b2VVLWM2SXVfVVlLTjhGckhXNGlXOW5ETHo2MUhWLTM2cjE4OURwTUcxTDNFWE41ai1JSGRVSWluN3JFcmk5eDhObnhpc3ltaWlQMENIRE5n?oc=5",
+      "domain": "The Logical Indian",
       "source_country": null,
       "language": "en"
     },

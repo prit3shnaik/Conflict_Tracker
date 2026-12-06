@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -1033,6 +1033,17 @@
       "location": null,
       "title": "Who's Behind The Hits? India's Most-Wanted Terror Figures Fall In Pakistan - NDTV",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTk4aXRONmVYUHpFVDRyRFBCVHpvTzBiZFB4UUZfblAyRTBVbDN6cFdHaEhiSmM5T0xPUldUbGFPMjBiMHJIeWtJaVVuUzZXYzZ0d2QteHhndmY0bXFhWVFxQUZSODBEcWhVNnliQ0YwOF9PVEJITG05SEtvNUgxTVNacTl3aDVJaGgtZWUzazVHMVZUUTFXbnRtUFdqVVdNaC1udGRXRzU0LVFIVV9BT0NWbGw1VHNXUHRxQQ?oc=5",
+      "domain": "NDTV",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3dKdS1rak9wV3lhLVBBRmdKcGIzZDJWOEZQVGl2UlNuZkw4ampHaGx3ZENzcmJXaVJhZG92dFJUWTVCeFFnOGw3VmVQZHppTFkxYXNnNmhzcDJzTFR2RVNqMXhlNGhHTGFxc0RUQVRPcElYdHY4dWx4S0JjYU51dk5OOF80X094LUlJeEx1akpBUmZaME9JcUJ0SUdaZ2wwRFlldXRVY1BKUQ?oc=5",
+      "date": "2026-04-16",
+      "name": null,
+      "location": null,
+      "title": "The 'Unknown Men' In Dhurandhar 2, And The Real Kills Behind Them - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd3dKdS1rak9wV3lhLVBBRmdKcGIzZDJWOEZQVGl2UlNuZkw4ampHaGx3ZENzcmJXaVJhZG92dFJUWTVCeFFnOGw3VmVQZHppTFkxYXNnNmhzcDJzTFR2RVNqMXhlNGhHTGFxc0RUQVRPcElYdHY4dWx4S0JjYU51dk5OOF80X094LUlJeEx1akpBUmZaME9JcUJ0SUdaZ2wwRFlldXRVY1BKUQ?oc=5",
       "domain": "NDTV",
       "source_country": null,
       "language": "en"
