@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -22,6 +22,17 @@
       "title": "Founder of Pakistan terror outfit Lashkar-e-Jabbar gunned down - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNDQxdnRkYTliZ0NHckNyUkVZTXNZdjBlVjY1X0g2VkdYanBsNFpMbThoYUx0c2V6ckVESHF5NHZjSjBVNWx3MG9zVnlMMWg0Y0R1UzNzSVJ2LURnMzhyWHUwU3A2STdONXItanBYQ2pZX0V1MThDeG5QVHl5Y1JqTEJFYzVtMzVzVS1zMGlYRURtRTc1dV9zTjQ2bG5id2FxSThjalJfaWUwTGVKbW1CcXR1RGc0VERsSVFLZXdQNnhUMWhwWUtzaHBpYmJjMW9nZmtveXRR0gHbAUFVX3lxTFBnMWl2cDRCNW1RWm5RWmpGZDhOcDFjcTFjdm5IaFhmLVJ3eFZFUmMyeDFmbjRTZkViTmhNN25HclU3UElIY19ZckNMWkRHTE1BZVJQT2k2RTh5c3BGNmdOTEF5M2xmM3JFaWxrdm5LWC02SXoyeFg1TFpqMlg0ZVdDRk5VV1k2TXp2NWZxaDBUZ2wtMzNDWVM0VnVCWThMbVkxQzZCclc4WjQyTWptaTN5ZnpJYTFvR01KeDVxWHVteDRZM3FuVkJ5Z28zMEQ1TkdJdENiUkhjXzljWQ?oc=5",
       "domain": "The Times of India",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmZjS29XbXRTYVItUjJHTVJfc3dHMDJxNEFLWk5MMWFvY3JRV0M0UXljaWVxUXhjTDFnS2lsR3Y4LVh1clNMeXNPNHk1ZkVTcDFwMF9fMV9td2Y5WS1RXy04Y0taekd1N1ROMlAzUW90Uk1uSEEyWDRZWHI5TV82YzEwTWJtdTV0NVRCZWlWcWEtR0dnd0l0dWZpbGxpYTZoUTY1TGRUcnZZSURJTjJybXFTOU15S0Via0E?oc=5",
+      "date": "2023-10-22",
+      "name": null,
+      "location": null,
+      "title": "Dawood Malik, founder of Lashkar-e-Jabbar, gunned down in Pakistan by unknown assailants - HinduPost",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZmZjS29XbXRTYVItUjJHTVJfc3dHMDJxNEFLWk5MMWFvY3JRV0M0UXljaWVxUXhjTDFnS2lsR3Y4LVh1clNMeXNPNHk1ZkVTcDFwMF9fMV9td2Y5WS1RXy04Y0taekd1N1ROMlAzUW90Uk1uSEEyWDRZWHI5TV82YzEwTWJtdTV0NVRCZWlWcWEtR0dnd0l0dWZpbGxpYTZoUTY1TGRUcnZZSURJTjJybXFTOU15S0Via0E?oc=5",
+      "domain": "HinduPost",
       "source_country": null,
       "language": "en"
     },
