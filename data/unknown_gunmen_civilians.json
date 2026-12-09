@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2266,6 +2266,17 @@
       "title": "11 coal miners kidnapped and killed by gunmen in Pakistan's Balochistan - Eastern Mirror",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUt1VFdfaEk2VzZxajQ4R0R2M1ZBX0QtaUs1Qm9zbTRDVnlnUkdjMVgxeVhQUnQya2ZlZFdoZkxTZ3ZpSmVscGFKV2ZlNEw3elZnMlR5QW5sQkVOR21yMk5TZDNTcjNHbWFuVnhPbnFQM3BLU3o4M3FsZFdRYUVtLThqc2RmRTZjTGxaaGtlYS1MNjZsOHhidzVpWV8yT1NJLWxMMVpvbXVWOWhW?oc=5",
       "domain": "Eastern Mirror",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcmhjMjJFVTU4ZmRRTTlzM1RfXzFKT2g4RHV3NW5JcEdDSGF6bFUtVVBHRXVnZ2JPUDg5UC1kVUlMV3o1ckd1UU01MnZPYzg2VUpIQVlzcTdTeEdhdFd1TldYY3JYSUFRc0d0QjFEaUhBYk9CTTQ3MXdnSERSdXl3d2tMRjMyRk9JdVZLUnFFY0VUVW9naFI3SE9QSUlGMjBWS2w2ZWxpMVN1cWUxTTcyaGlERDhFWkQ1U0d1VGtqTmY1b3JfZXVQMFY3T0lCWklmU3p0Ynh0NVk1d3J4Vjc1Z3pEOVpFVGJ00gHuAUFVX3lxTFBzZ1ptMFNzVFI4Vkt6cEVNeUhJNUw5bGIxTFdwLXFqSjRJN2U3QzJ3OGtWeUpUcmhIVEJnbndwUDhJajBDaGlORno1R1M5ajRMbDdBMXkyM2E0eVJqU3huclBHM0RUcGhHY25RTlEwUDJuUHF6NGNLZlMyYkdVMUFncXVfbTMzaXEtT0pPaGdFRExxRGVGRGllQlI5QTRjbnZBcC1IRTVaRTR5U2R3V2Q1TlY3UXh0S3kySnVLclNMRVRfcWtsdHNybER1U3FWeWVjUlNKMzBpemVUaVN2bFBHYzhSQ254QVNVLW8tNWc?oc=5",
+      "date": "2026-12-09",
+      "name": null,
+      "location": null,
+      "title": "Reko Diq attack Pakistan registers case against unknown gunmen under anti-terrorism act - The Week",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcmhjMjJFVTU4ZmRRTTlzM1RfXzFKT2g4RHV3NW5JcEdDSGF6bFUtVVBHRXVnZ2JPUDg5UC1kVUlMV3o1ckd1UU01MnZPYzg2VUpIQVlzcTdTeEdhdFd1TldYY3JYSUFRc0d0QjFEaUhBYk9CTTQ3MXdnSERSdXl3d2tMRjMyRk9JdVZLUnFFY0VUVW9naFI3SE9QSUlGMjBWS2w2ZWxpMVN1cWUxTTcyaGlERDhFWkQ1U0d1VGtqTmY1b3JfZXVQMFY3T0lCWklmU3p0Ynh0NVk1d3J4Vjc1Z3pEOVpFVGJ00gHuAUFVX3lxTFBzZ1ptMFNzVFI4Vkt6cEVNeUhJNUw5bGIxTFdwLXFqSjRJN2U3QzJ3OGtWeUpUcmhIVEJnbndwUDhJajBDaGlORno1R1M5ajRMbDdBMXkyM2E0eVJqU3huclBHM0RUcGhHY25RTlEwUDJuUHF6NGNLZlMyYkdVMUFncXVfbTMzaXEtT0pPaGdFRExxRGVGRGllQlI5QTRjbnZBcC1IRTVaRTR5U2R3V2Q1TlY3UXh0S3kySnVLclNMRVRfcWtsdHNybER1U3FWeWVjUlNKMzBpemVUaVN2bFBHYzhSQ254QVNVLW8tNWc?oc=5",
+      "domain": "The Week",
       "source_country": null,
       "language": "en"
     }
