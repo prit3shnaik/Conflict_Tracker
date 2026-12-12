@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2311,6 +2311,17 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeTlFQzliUDBoZk5PblZhM2o0RzhXU25faG9WOG5heThvUzZoMWY3ZzBHNHFxMDNleW9qYnVSVG15R1lOblNOakZYWWgtZFVndWE5TG9vb0JmcWhSVXVmTXk2bnlSRjUwSXhrYmdSb3RsVldTQW1pa1Q0TGo0MXpQV3hpOVl6UnJ2UjZnZ0ZNbDlXLWNHWDJPZy05N1ZfSjNiQURuOUFpeWI2WEhLb3NKc1RrdWJoNnhlLXJr0gG_AUFVX3lxTFBmazBaOWZvWG0xbVNUbUV5SkI0d1FYVkp4eE1NSHI4VUJmYTVSelNGY0h3MUptNnA1TnFWNGtkeDdfc0QtN2dXNHAwSWVFTFZJdFZlbGozbnlUTDZlQVBDMG5UMWZtT0FvWEMyUW1CTGtYeGo3YXRqM1NWNjUyQkdwZ2sxSGJMUDdPMFYzVzYxZm9CSnJad18wNVZnQVQ4akR6Z3hCWjdPNzY4LWlteGl0enQ1a0RwalVWZHpSSUZn?oc=5",
       "domain": "Daily Excelsior",
       "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "date": "2026-12-12",
+      "name": null,
+      "location": null,
+      "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
+      "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "domain": "Dawn",
+      "source_country": "Pakistan",
       "language": "en"
     }
   ]
