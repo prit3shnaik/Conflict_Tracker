@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2320,6 +2320,17 @@
       "location": null,
       "title": "Cop martyred, child injured as gunmen attack polio security team in KP's Bajaur",
       "url": "https://www.dawn.com/news/2050754/cop-martyred-child-injured-as-gunmen-attack-polio-security-team-in-kps-bajaur",
+      "domain": "Dawn",
+      "source_country": "Pakistan",
+      "language": "en"
+    },
+    {
+      "event_id": "https://www.dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla",
+      "date": "2026-12-13",
+      "name": null,
+      "location": null,
+      "title": "2 CTD constables martyred by armed assailants in KP's Shangla",
+      "url": "https://www.dawn.com/news/2050969/2-ctd-constables-martyred-by-armed-assailants-in-kps-shangla",
       "domain": "Dawn",
       "source_country": "Pakistan",
       "language": "en"
