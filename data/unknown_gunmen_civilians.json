@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -22,6 +22,28 @@
       "title": "Maulana Sami-ul-Haq killed by unknown assailants - Arab News PK",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSk9BclRDZTRFX0taY0JYYUZSNFA3Tmt4UVVfclFidjAyWThQd1Z3azE0Mk8xeUI5eE1wbGY2d0Z4QWl6ZFQ4b29POVFLRlJuWVBMaUY0eFFRendMMU5wVHd1VzZXcnhjdXdOcUprdFJxbENGNVNRRVBMcWRUUm9ZcDVmMG5Xbzg4U3Q4aTd6d053aUk?oc=5",
       "domain": "Arab News PK",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aX1R2dDBtQTBBRGoxS3lldmNnUm5IenJWTGMySVV3dTRlZVlfQzBGUjFkVVlTWkY1Z3BQQ2NJOU5HRUsxOENCZQ?oc=5",
+      "date": "2019-11-27",
+      "name": null,
+      "location": null,
+      "title": "JUI-F leader Mufti Kifayatullah injured after attack by unknown assailants - Dawn",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aX1R2dDBtQTBBRGoxS3lldmNnUm5IenJWTGMySVV3dTRlZVlfQzBGUjFkVVlTWkY1Z3BQQ2NJOU5HRUsxOENCZQ?oc=5",
+      "domain": "Dawn",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1g3ODZnb1pHeWdvdzAyMEZmVkh0Q19jOV9QcktzczNwZ0hac3cwMURYQVhDbGU5S2xrUjdydXlmY2dTSjZhMkJYcHphNlU5YVdiam1nTUFmOGI4RmF1QmNTc2lWa0RLaHNtYW5fZzZZaDBFdFVTZWJDZjJaWnFZd1A2ZG90VGFkTVlBb2Zlc0lvQTBOaU82OE9BaXhhR0ZsSFA2XzlZY9IBrwFBVV95cUxQT3NFRWk1SDNoOXRzZE9JTFMyZEF0ZzFRZTh2M3NXeU9mX1hKYkhJT1R4blMxaGI3NVhha1NQNndWeENDYmFZalh2NUxrb1RUR1d3MWRsU2R1QU1LT2tpblJHUVVMMDZsYUMzU2hyNWxjTU1sbXpxLUh5UmstNnFVYkRlQUIyOU5CZXd0cHFnV2xjdFJIbjd6eEVxeVg4bktvVGhxMzhVcGVBbEZob1Jv?oc=5",
+      "date": "2020-12-23",
+      "name": null,
+      "location": null,
+      "title": "Pakistani national beaten to death by unknown assailants in Germany - The Express Tribune",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV1g3ODZnb1pHeWdvdzAyMEZmVkh0Q19jOV9QcktzczNwZ0hac3cwMURYQVhDbGU5S2xrUjdydXlmY2dTSjZhMkJYcHphNlU5YVdiam1nTUFmOGI4RmF1QmNTc2lWa0RLaHNtYW5fZzZZaDBFdFVTZWJDZjJaWnFZd1A2ZG90VGFkTVlBb2Zlc0lvQTBOaU82OE9BaXhhR0ZsSFA2XzlZY9IBrwFBVV95cUxQT3NFRWk1SDNoOXRzZE9JTFMyZEF0ZzFRZTh2M3NXeU9mX1hKYkhJT1R4blMxaGI3NVhha1NQNndWeENDYmFZalh2NUxrb1RUR1d3MWRsU2R1QU1LT2tpblJHUVVMMDZsYUMzU2hyNWxjTU1sbXpxLUh5UmstNnFVYkRlQUIyOU5CZXd0cHFnV2xjdFJIbjd6eEVxeVg4bktvVGhxMzhVcGVBbEZob1Jv?oc=5",
+      "domain": "The Express Tribune",
       "source_country": null,
       "language": "en"
     },
@@ -55,6 +77,17 @@
       "title": "Pakistan: Unknown assailants hurl bomb inside Senator's house - ANI News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjBZY0xwOFllb1M3RkktanAwR2FSYlQ2MEsteDcyOEZ2eThWd0toTThXRmNMclpYRjdTbV91S0ViWWY4NndpR2pGNkxDaUo3bXNYU0oyNkkzblRQdl9zbGhLMGs1eUk4NVVDVEJkWGtyUGxhbGxGeXVCU0t4M3ZfelhVZW10S04xRkpHbEZDY2JvVk5Lc0lKYi1wQjc0TVhvaExkQjJnUU1ncHEwQVFlR1Zhbw?oc=5",
       "domain": "ANI News",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3Y5dC12TF96RmVfTHJQaVhyeWFvQnZ3YXdmMW5GTEptV04tbG9ZZXJid2pNWjBIZC15WW55Y21rbVg0RDdyZmFSeUZmRDhUeDMzeUVjd29mVzM1UzhQMU1TdTlaLWhHZmpYbzhWam1vVVB5TkNnbHNEZ3JrVVN1bWFfWVNQSExGRUtjMEJ6SGpEbEJTb24tR2VNekdJVzdiUHo2c0Qya9IBtAFBVV95cUxOa0xKOFlkWHhzdnJGdm1BbEc0NWhsVEhSQmh2cWNreHBQOVVGR0hfaW5oX2J0LXpkMUh1WjQ1Y0hxaFY5a19tVjBqSUNvQ2Z2cHB3a096VmpoZ2gyZGN6VlJsYi1ycVdBbFNENTQwWEtnYnNHZzdUdkltTGdkNnVGenpXQ21RVndGSkJSaDBSdldUU085VzgxeXh4OHRyZWlaOHA3T1gxTjM2SVNPTC1JanZnSEY?oc=5",
+      "date": "2022-09-28",
+      "name": null,
+      "location": null,
+      "title": "One Chinese national killed, 2 injured by unidentified gunmen in Pakistan - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3Y5dC12TF96RmVfTHJQaVhyeWFvQnZ3YXdmMW5GTEptV04tbG9ZZXJid2pNWjBIZC15WW55Y21rbVg0RDdyZmFSeUZmRDhUeDMzeUVjd29mVzM1UzhQMU1TdTlaLWhHZmpYbzhWam1vVVB5TkNnbHNEZ3JrVVN1bWFfWVNQSExGRUtjMEJ6SGpEbEJTb24tR2VNekdJVzdiUHo2c0Qya9IBtAFBVV95cUxOa0xKOFlkWHhzdnJGdm1BbEc0NWhsVEhSQmh2cWNreHBQOVVGR0hfaW5oX2J0LXpkMUh1WjQ1Y0hxaFY5a19tVjBqSUNvQ2Z2cHB3a096VmpoZ2gyZGN6VlJsYi1ycVdBbFNENTQwWEtnYnNHZzdUdkltTGdkNnVGenpXQ21RVndGSkJSaDBSdldUU085VzgxeXh4OHRyZWlaOHA3T1gxTjM2SVNPTC1JanZnSEY?oc=5",
+      "domain": "The Pioneer",
       "source_country": null,
       "language": "en"
     },
@@ -2332,6 +2365,28 @@
       "title": "Reko Diq attack: Pakistan registers case against unknown gunmen under anti-terrorism act - Daily Excelsior",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeTlFQzliUDBoZk5PblZhM2o0RzhXU25faG9WOG5heThvUzZoMWY3ZzBHNHFxMDNleW9qYnVSVG15R1lOblNOakZYWWgtZFVndWE5TG9vb0JmcWhSVXVmTXk2bnlSRjUwSXhrYmdSb3RsVldTQW1pa1Q0TGo0MXpQV3hpOVl6UnJ2UjZnZ0ZNbDlXLWNHWDJPZy05N1ZfSjNiQURuOUFpeWI2WEhLb3NKc1RrdWJoNnhlLXJr0gG_AUFVX3lxTFBmazBaOWZvWG0xbVNUbUV5SkI0d1FYVkp4eE1NSHI4VUJmYTVSelNGY0h3MUptNnA1TnFWNGtkeDdfc0QtN2dXNHAwSWVFTFZJdFZlbGozbnlUTDZlQVBDMG5UMWZtT0FvWEMyUW1CTGtYeGo3YXRqM1NWNjUyQkdwZ2sxSGJMUDdPMFYzVzYxZm9CSnJad18wNVZnQVQ4akR6Z3hCWjdPNzY4LWlteGl0enQ1a0RwalVWZHpSSUZn?oc=5",
       "domain": "Daily Excelsior",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUN1elN5bXIyU2MwU1BQWXN4ek0zejU4SlhuMm80M2VRcjhGLXZnS3BZalRCS1hHMkJ5QnZ5QmdYRFcxRklLN3BWZkI5NzEtZDRXUkpsLTdrRlpXUjRQUWNEOUxDRjB6WTFydEZvTFl1SG9qRFZpM0ZKTHNkckhiUVFsYjdGTUwxdVFZN0xtZXNzdUJoeVpZZGJNaVdpcWNteThRTzRlWnZhSENnbEtJRU4yenRBVjJ0ajg2WWhVQdIBxAFBVV95cUxNZmh3WVU0a0ZFbEVUMVIwUHpJTUlYZ2Z5aWJLcjlORi04Q3FydEZrVHJKWVdwTzgyLVh4Y1NWQ0dEOWQ0RDZ6aFQxX3ktOGZxdmhVbWxkZjNGUi1tT2p2WU9RM0NyNzVEYU9qeUN1bC1QTnJocDkyZHB1X2sybHlDWDdsZWt5SllGWHJIZmgzNjRHTzU4VkpJMlpVa2FNZG9MX1ctaVZJdTlvZ1pqaEhwNFlkMGgyb2ppMHVGdzRkSndzSmst?oc=5",
+      "date": "2026-12-09",
+      "name": null,
+      "location": null,
+      "title": "Reko Diq attack: Pakistan registers case against unknown gunmen under anti-terrorism act - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUN1elN5bXIyU2MwU1BQWXN4ek0zejU4SlhuMm80M2VRcjhGLXZnS3BZalRCS1hHMkJ5QnZ5QmdYRFcxRklLN3BWZkI5NzEtZDRXUkpsLTdrRlpXUjRQUWNEOUxDRjB6WTFydEZvTFl1SG9qRFZpM0ZKTHNkckhiUVFsYjdGTUwxdVFZN0xtZXNzdUJoeVpZZGJNaVdpcWNteThRTzRlWnZhSENnbEtJRU4yenRBVjJ0ajg2WWhVQdIBxAFBVV95cUxNZmh3WVU0a0ZFbEVUMVIwUHpJTUlYZ2Z5aWJLcjlORi04Q3FydEZrVHJKWVdwTzgyLVh4Y1NWQ0dEOWQ0RDZ6aFQxX3ktOGZxdmhVbWxkZjNGUi1tT2p2WU9RM0NyNzVEYU9qeUN1bC1QTnJocDkyZHB1X2sybHlDWDdsZWt5SllGWHJIZmgzNjRHTzU4VkpJMlpVa2FNZG9MX1ctaVZJdTlvZ1pqaEhwNFlkMGgyb2ppMHVGdzRkSndzSmst?oc=5",
+      "domain": "ThePrint",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOTVpGOTc3LXpGMnhjT2NXY1dOQW1sdkJlbVQtMFFFTExaLWlJdzJUQXdhSF9zWWNRTWlQckhJMmZ0QTZlUzYxcWFib25qMmtMenJ2WTB0WHpCYVd3UUV3dEI5SkpxUnRMU2VrdVpFdGdUcG5DVGRMQw?oc=5",
+      "date": "2026-12-09",
+      "name": null,
+      "location": null,
+      "title": "Former Military Officer from Afghanistan Killed in Quetta, Pakistan - 8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOTVpGOTc3LXpGMnhjT2NXY1dOQW1sdkJlbVQtMFFFTExaLWlJdzJUQXdhSF9zWWNRTWlQckhJMmZ0QTZlUzYxcWFib25qMmtMenJ2WTB0WHpCYVd3UUV3dEI5SkpxUnRMU2VrdVpFdGdUcG5DVGRMQw?oc=5",
+      "domain": "8AM Media",
       "source_country": null,
       "language": "en"
     },
