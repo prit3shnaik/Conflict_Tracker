@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -154,6 +154,17 @@
       "title": "Key LeT commander killed by unidentified men in Pakistan - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzRoTzJiUGNlbEZjd2NvNVdjUkpkTjFRTGhzLVRybHB1N0Z4aGxBU1pBLUgyYUxyYXBxSVJTNXRIS3ZOb3NiTkJ0TVRISmV5OV94dVB0aUdtMnJZNFlIcWNUU18tLWtLZkRQRFFJYmsyejE1M0MteGcwdFota2hmTml2VXYxNGVlRkd5R0tra054MUI0ZzI2RFN5eVJNdy1YZTJNUU81QVBPajRDUzZGdVdpX0hHS0dreVpSTW5mcHNUa0FIYmZHdXhhd3Vod9IB0wFBVV95cUxNdHRnZzZzMUl0cHZ4TDNQc1lhZHFVSElLcU9wLWdrZ0dudzV4MGlEV0Q4R3RTLUl5WFhwUlM3N0ozdW54ZG5lUl9aQXhCaUVxbkZoQ0Y4VDVMbUEwRklsLXdzb2o3SGU3VjJVZVZjcS1xcnhFRWliazBWUUZmSGxmeUpMM3BteGplRmVhZnJrRGlvd1ROa3Q1WXhFTlZZX3V1S2xjY3NmREl5bDhTVGJRMXVRMGVFb1phR212MWtYa0Ntamd5cmE4SExWdWFOT1N3Ynhn?oc=5",
       "domain": "The Times of India",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUhLME5pX3h4am96NUREb0RRZkFzVTNMOU53cTM1Q0lhOW1MU2NTM2pwalJPUmFwRXVBeUE5eDNyQjZ6TFMwRGtVWlBoYjFKemkyOF9TM2pKdVRYajlwc3NVRXltTUtJTGxURkxoNTAyMFg0bWdmYXpwTTdYSGxtUEhUeXk0SFpMbzd6N3R0SVRkY2ZyTGQ1UzRraGNhY1VCdlpmVWVBVnJiRWxCdVVkMW1kTUNZY2JFcXlJNG5GMkxGdVViRTZZ0gHMAUFVX3lxTE9IRm5aVjhuemk4bEpJR0hOaHNHcUJVMjJJWTlHNkRSXzBMV29abWxXRVlDSUhzUkg0OGpvajd4SmtLb2s0OHZfQWY0YnJWWlp2a2x0RGdZdU9pSU9VX2xDUnpqeUFOMXhPZVdyeDFVLXhNT3RqUE94NzFaZmRYclVhbDI1S2Q5ZjByQ1Zfai1HVWwxallna2Z6S1Y5d1lkWFgzNWJmYjdYc1FOUWVsMFFnbzk2OG5UV3BBeHVhZkpwZkV2cF91OUpnWF80Ug?oc=5",
+      "date": "2023-11-10",
+      "name": null,
+      "location": null,
+      "title": "Pakistan: LeT Commander Akram Khan Ghazi shot dead by unknown assailants in Bajaur - Organiser",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUhLME5pX3h4am96NUREb0RRZkFzVTNMOU53cTM1Q0lhOW1MU2NTM2pwalJPUmFwRXVBeUE5eDNyQjZ6TFMwRGtVWlBoYjFKemkyOF9TM2pKdVRYajlwc3NVRXltTUtJTGxURkxoNTAyMFg0bWdmYXpwTTdYSGxtUEhUeXk0SFpMbzd6N3R0SVRkY2ZyTGQ1UzRraGNhY1VCdlpmVWVBVnJiRWxCdVVkMW1kTUNZY2JFcXlJNG5GMkxGdVViRTZZ0gHMAUFVX3lxTE9IRm5aVjhuemk4bEpJR0hOaHNHcUJVMjJJWTlHNkRSXzBMV29abWxXRVlDSUhzUkg0OGpvajd4SmtLb2s0OHZfQWY0YnJWWlp2a2x0RGdZdU9pSU9VX2xDUnpqeUFOMXhPZVdyeDFVLXhNT3RqUE94NzFaZmRYclVhbDI1S2Q5ZjByQ1Zfai1HVWwxallna2Z6S1Y5d1lkWFgzNWJmYjdYc1FOUWVsMFFnbzk2OG5UV3BBeHVhZkpwZkV2cF91OUpnWF80Ug?oc=5",
+      "domain": "Organiser",
       "source_country": null,
       "language": "en"
     },
@@ -670,6 +681,17 @@
       "location": null,
       "title": "Unidentified gunmen kidnap NCCIA senior officer at his residence - Business Recorder",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPck9VRDJYbXFobEF4MFZaTk5jMVBpT1RCYnJwbFZCUzlzWV9rakdLdjJYSmdmanI4dUo1ay1CdVE2a2E1MWk4ZWV1OHhlTkNYV2VTYnc3alVUYzYtLWtsd0g3OVF4b3ZScWFtMUw2SU9BU0JnUnQ1MVJCeXNHWTNVY21lNUJmbmlrbEJJZEp0Q2k2THIzaFh5TDFmd3gzWG1GMnI3TTF0b9IBVkFVX3lxTE4wTWxlYWtiYWZIN2JhenJOX1NXYmxXX2ltVUFraW1PbWdUMnhDM2xBdDBRNGEyOWpodkx5LVkxRm1QYXlWTXF1NGEzYWxSeklYMFVRcGxn?oc=5",
+      "domain": "Business Recorder",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UlJwSXZuVFR3UmpsWDY0TTR1N3lKYmZSbzRpekRsMW9OWVdtN016NUJ1UWl6T05Ha1hxVEl3RUFUVEE2ckc3bGl0UHlOZ0xh0gFWQVVfeXFMTjBNbGVha2JhZkg3YmF6ck5fU1dibFdfaW1VQWtpbU9tZ1QyeEMzbEF0MFE0YTI5amh2THktWTFGbVBheVZNcXU0YTNhbFJ6SVgwVVFwbGc?oc=5",
+      "date": "2025-10-19",
+      "name": null,
+      "location": null,
+      "title": "Unidentified gunmen kidnap NCCIA senior officer at his residence - Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UlJwSXZuVFR3UmpsWDY0TTR1N3lKYmZSbzRpekRsMW9OWVdtN016NUJ1UWl6T05Ha1hxVEl3RUFUVEE2ckc3bGl0UHlOZ0xh0gFWQVVfeXFMTjBNbGVha2JhZkg3YmF6ck5fU1dibFdfaW1VQWtpbU9tZ1QyeEMzbEF0MFE0YTI5amh2THktWTFGbVBheVZNcXU0YTNhbFJ6SVgwVVFwbGc?oc=5",
       "domain": "Business Recorder",
       "source_country": null,
       "language": "en"
