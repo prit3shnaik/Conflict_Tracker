@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2443,6 +2443,17 @@
       "url": "https://www.dawn.com/news/2051172/police-shoot-dead-2-attackers-in-kps-bajaur-after-assault-on-polio-vaccination-team",
       "domain": "Dawn",
       "source_country": "Pakistan",
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3J6SDJ5aDNiYVh2V0FKZFhzVnJXSV9sTnQtTE1GXy1tRGpSYmxYWlpUT09fYm84TzFyOENCYVJyb2RYdGRvSFpManBQclZkSlNkQ0ZZZ1lqeGdHdkthcEpCUUhQT3pBbDNQZ0EtQ2VqR211RWZja2FiXy1wcFBUM0tCdGE5MU1zUHlsSzUxeXJpLXB1SmRXVTRJZzF3UQ?oc=5",
+      "date": "2026-12-20",
+      "name": null,
+      "location": null,
+      "title": "Pakistan says gunmen killed four Pakistanis in Iran's Sistan-Baluchestan - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3J6SDJ5aDNiYVh2V0FKZFhzVnJXSV9sTnQtTE1GXy1tRGpSYmxYWlpUT09fYm84TzFyOENCYVJyb2RYdGRvSFpManBQclZkSlNkQ0ZZZ1lqeGdHdkthcEpCUUhQT3pBbDNQZ0EtQ2VqR211RWZja2FiXy1wcFBUM0tCdGE5MU1zUHlsSzUxeXJpLXB1SmRXVTRJZzF3UQ?oc=5",
+      "domain": "MLQ.ai",
+      "source_country": null,
       "language": "en"
     }
   ]
