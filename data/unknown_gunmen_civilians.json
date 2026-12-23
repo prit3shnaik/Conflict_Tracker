@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -1749,6 +1749,17 @@
       "title": "Pulwama Attack Mastermind Hamza Burhan Killed by Unknown Gunmen in PoK - Daily Pioneer",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMlNPak1JVzJDU3BNTDJveFlsbUdMWnpmeXNGRTc5OWhObFNhc0hBblhWbmRUMEREaWROMWVWa25mYjYwTEJLcTBSNklqeVhqaVByRXZnZi1WVTEyazV3YWVmcHB3bGY4eHhOTmhqTWkwZmFNb1EyWGZKcHZpcFpVbG5obmtXLWFDcmJ0LUN5cHMyQ1MxT2x5Ty1WTURBb0EyY3fSAbgBQVVfeXFMUHZYQXFieXk3Wk9SR2pnSDZ2d21LcFhac0RpVmRoVlc3dUNHZklKcGd1aVpZbkRjenlwZW5JR0VWTkcwMURiV1dWbUhHNktDZE01LS05dnBzRjNGTmN2YVJGNDM5WWY4aUgwYWc1bGFJOVJWeWZUVlJnVEt0U2t4RmJvWG5VX19zOE16c2h0VUt6Q3VxMkdNREJpaVYzWmI3M1FXaktsUGVHb3kzRUp3YlNjQUpETFRKMw?oc=5",
       "domain": "Daily Pioneer",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYktVWjUwUzI5cDdreUdiS3M1VThqamEtZWlSazc4TWNic2I4LVA1UGNzRmt1X2l2WmxQYmFzcm5JTFdrLXI0V2RrNWNUWS1TQk1QSFJkZ3J1TTJfRDJ1NW1rNWNuTmhmSHFQQzBLcWZiU1pYUHJ6bXBjMDNkQjUxeFNPUE5pU0tENDhOSzBfczFuUXNqeGloLXRoRHlwRUhRamJuaHJFbzUxVWJOWXJockxWMWXSAboBQVVfeXFMT0M1Z0N5aWU2MVFqRk1ZQVVWZHVZYnJzZlVXQmt3NEhhWXdYWWlPUXhiY2lqM2JXSUtlVEdnLWV1QVBGYzNnbDY3aXRsY010QnllVU43bzdmeFRMM2Rqb0lBSlFUdlBsT2x1N2NTXzRreHdRMElHVjNRaEpGYXozSlJsbjFSdTY0bk0xeHAxdUszYnBvNFZLT3Qza25Lb3d1dUo5VTlpd29hX2VFU2pTcVgzdWlrR2lwMTNR?oc=5",
+      "date": "2026-05-21",
+      "name": null,
+      "location": null,
+      "title": "Pulwama Plotter Hamza Burhan Shot Dead By Unknown Gunmen In PoK - ETV Bharat",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYktVWjUwUzI5cDdreUdiS3M1VThqamEtZWlSazc4TWNic2I4LVA1UGNzRmt1X2l2WmxQYmFzcm5JTFdrLXI0V2RrNWNUWS1TQk1QSFJkZ3J1TTJfRDJ1NW1rNWNuTmhmSHFQQzBLcWZiU1pYUHJ6bXBjMDNkQjUxeFNPUE5pU0tENDhOSzBfczFuUXNqeGloLXRoRHlwRUhRamJuaHJFbzUxVWJOWXJockxWMWXSAboBQVVfeXFMT0M1Z0N5aWU2MVFqRk1ZQVVWZHVZYnJzZlVXQmt3NEhhWXdYWWlPUXhiY2lqM2JXSUtlVEdnLWV1QVBGYzNnbDY3aXRsY010QnllVU43bzdmeFRMM2Rqb0lBSlFUdlBsT2x1N2NTXzRreHdRMElHVjNRaEpGYXozSlJsbjFSdTY0bk0xeHAxdUszYnBvNFZLT3Qza25Lb3d1dUo5VTlpd29hX2VFU2pTcVgzdWlrR2lwMTNR?oc=5",
+      "domain": "ETV Bharat",
       "source_country": null,
       "language": "en"
     },
