@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -385,6 +385,17 @@
       "title": "Lashkar Terrorist Commander Sheikh Yousuf Afridi Killed By Unidentified Gunmen In Khyber Pakhtunkhwa Pakistan - The Logical Indian",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON2RqaUswZEZEMENtMXhaZzFHNnVxS092V2RLamJXbUdRaFkwMHNyTGVCM3pEMGVpcEdZVFgwVklXZFoySVNROFZHQXVLVG96d3BEcGpFT2pzUnFvSmNyX1RQV3hZQ1RNcGtzZWZqOXk3WWc5eTMxSXYzNjU4dWhFOGktbmk0b2VVLWM2SXVfVVlLTjhGckhXNGlXOW5ETHo2MUhWLTM2cjE4OURwTUcxTDNFWE41ai1JSGRVSWluN3JFcmk5eDhObnhpc3ltaWlQMENIRE5n?oc=5",
       "domain": "The Logical Indian",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY29iOTllUmIxemo5amUyc2ZxcDNGNndiZmF2TmRmdmVRcDcxbEZVY04yakxKcUFCWXFTUHo3MzFCZm11TGhEZE1UR2RnWU9lMW1PMWZLSm9OSkZqNUFvM21ReFNSNlJ3dnBmTGQ0WDJKYnJvRzVzWHBfclR2MnRpX1BfV05ibmgzWGNvb1czZGNfZnpCSnRCNExSbDBTQ1V3N2sxMlhXbU1tcDU2UlVIZDhmQUpkV180QW05VlF5alktN21TakMxQ2VRSE5MUzVRc2lDeVozaHh0QTZ4UmJKS1V1MjNMRWIxV3BzSUJCVUtWT0RYZFg3bjJ30gH_AUFVX3lxTE1mRHZtaWpfM280MFktemtsamp2My1MbXk0VUdoa21VaWg1NklkYm4ySlVvRFRQMC1xVFBIZWVfQThkeDJfd29lOTE5bXowcU5tSENJZERaRW1qajhvSEZxMUx0RHlfWTZYTldYZGpocW05emlDblA5NzFEZEo1bkhxRG42QU05eTZ0a1ZYX18wY21QMmgxTUE5bzBHRVVfVHVRcjFmNUtGQmRSTWxpVDFFdVVzWXRyeklWVUtVYldreVpUcjJSbENoakhmMXBOeXBfSzVhUkMtM3BZY0F6MWQ0dmtLVzkwa0pmVExaSkpKMHNxeG9heGhwSXJVbk9xUQ?oc=5",
+      "date": "2026-04-26",
+      "name": null,
+      "location": null,
+      "title": "Hafiz Saeed's Close Associate And Top LeT Terrorist Sheikh Yusuf Afridi Shot Dead By Unidentified Gunmen In Khyber Pakhtunkhwa - Republic World",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY29iOTllUmIxemo5amUyc2ZxcDNGNndiZmF2TmRmdmVRcDcxbEZVY04yakxKcUFCWXFTUHo3MzFCZm11TGhEZE1UR2RnWU9lMW1PMWZLSm9OSkZqNUFvM21ReFNSNlJ3dnBmTGQ0WDJKYnJvRzVzWHBfclR2MnRpX1BfV05ibmgzWGNvb1czZGNfZnpCSnRCNExSbDBTQ1V3N2sxMlhXbU1tcDU2UlVIZDhmQUpkV180QW05VlF5alktN21TakMxQ2VRSE5MUzVRc2lDeVozaHh0QTZ4UmJKS1V1MjNMRWIxV3BzSUJCVUtWT0RYZFg3bjJ30gH_AUFVX3lxTE1mRHZtaWpfM280MFktemtsamp2My1MbXk0VUdoa21VaWg1NklkYm4ySlVvRFRQMC1xVFBIZWVfQThkeDJfd29lOTE5bXowcU5tSENJZERaRW1qajhvSEZxMUx0RHlfWTZYTldYZGpocW05emlDblA5NzFEZEo1bkhxRG42QU05eTZ0a1ZYX18wY21QMmgxTUE5bzBHRVVfVHVRcjFmNUtGQmRSTWxpVDFFdVVzWXRyeklWVUtVYldreVpUcjJSbENoakhmMXBOeXBfSzVhUkMtM3BZY0F6MWQ0dmtLVzkwa0pmVExaSkpKMHNxeG9heGhwSXJVbk9xUQ?oc=5",
+      "domain": "Republic World",
       "source_country": null,
       "language": "en"
     },
