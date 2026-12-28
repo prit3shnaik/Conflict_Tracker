@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -1764,6 +1764,28 @@
       "language": "en"
     },
     {
+      "event_id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRBaE1LZ1pzNkJMXzBSZWRaTlVKTFl1SnVfN1F5LXZxdHBFckN1dHpsQjZUZVBaQ0IxbV9PakNHbWY5TzlHSEoxY3VjdWZqTmQyVmlNX21IN3NuY3hpekFEdjVtOGlkdlI5Q0hrY294T0FUVy0yb0N3NzRDem01alNncU8yZkZPYmtWUUtnbmZCUmJ4d19kTFFn0gGfAUFVX3lxTE93aHdGa0VSVGFhcmwwNWxKcmhXRFplaDhpUGFhZEVwLW10aXVocUpTeHNsdXhGc1BFZ1BFZW9vak9VdkIyVjZRVUhBUDI0QVFreWxSRlhmUUVyS3N2aWxvMDNJamFHOGpLUkRFR1ZPRHhtbmlKZElyZWpZekMzV09CNTlaZWhTSHctVmhadzZhQjFyYjFFZ3RIeW1jSHBHcw?oc=5",
+      "date": "2026-05-21",
+      "name": null,
+      "location": null,
+      "title": "Pulwama attack mastermind Hamza Burhan shot dead by unidentified gunmen in PoK - PTC News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWRBaE1LZ1pzNkJMXzBSZWRaTlVKTFl1SnVfN1F5LXZxdHBFckN1dHpsQjZUZVBaQ0IxbV9PakNHbWY5TzlHSEoxY3VjdWZqTmQyVmlNX21IN3NuY3hpekFEdjVtOGlkdlI5Q0hrY294T0FUVy0yb0N3NzRDem01alNncU8yZkZPYmtWUUtnbmZCUmJ4d19kTFFn0gGfAUFVX3lxTE93aHdGa0VSVGFhcmwwNWxKcmhXRFplaDhpUGFhZEVwLW10aXVocUpTeHNsdXhGc1BFZ1BFZW9vak9VdkIyVjZRVUhBUDI0QVFreWxSRlhmUUVyS3N2aWxvMDNJamFHOGpLUkRFR1ZPRHhtbmlKZElyZWpZekMzV09CNTlaZWhTSHctVmhadzZhQjFyYjFFZ3RIeW1jSHBHcw?oc=5",
+      "domain": "PTC News",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkhRbmFUSGxlQWFZQXIwYjdXVC1hMm50SDVQQ0J3M0t0bUtaaVBGbTNVWU9OaDh3d2dCbW9vV2FrV2d3bEx3TUJJSjZHSW1XUE1aemxSQWxyMW9MZURPOUtpeHdfcmFiME55ZTBmbGVLczNxajRmQmxOU0JqSTJlTE9PQlBYUUNldWRCek1va3BKVklnU21MckdBdXBUci1mQXQ3YURxNDZYTVXSAbgBQVVfeXFMUHZYQXFieXk3Wk9SR2pnSDZ2d21LcFhac0RpVmRoVlc3dUNHZklKcGd1aVpZbkRjenlwZW5JR0VWTkcwMURiV1dWbUhHNktDZE01LS05dnBzRjNGTmN2YVJGNDM5WWY4aUgwYWc1bGFJOVJWeWZUVlJnVEt0U2t4RmJvWG5VX19zOE16c2h0VUt6Q3VxMkdNREJpaVYzWmI3M1FXaktsUGVHb3kzRUp3YlNjQUpETFRKMw?oc=5",
+      "date": "2026-05-21",
+      "name": null,
+      "location": null,
+      "title": "Pulwama Attack Mastermind Hamza Burhan Killed by Unknown Gunmen in PoK - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkhRbmFUSGxlQWFZQXIwYjdXVC1hMm50SDVQQ0J3M0t0bUtaaVBGbTNVWU9OaDh3d2dCbW9vV2FrV2d3bEx3TUJJSjZHSW1XUE1aemxSQWxyMW9MZURPOUtpeHdfcmFiME55ZTBmbGVLczNxajRmQmxOU0JqSTJlTE9PQlBYUUNldWRCek1va3BKVklnU21MckdBdXBUci1mQXQ3YURxNDZYTVXSAbgBQVVfeXFMUHZYQXFieXk3Wk9SR2pnSDZ2d21LcFhac0RpVmRoVlc3dUNHZklKcGd1aVpZbkRjenlwZW5JR0VWTkcwMURiV1dWbUhHNktDZE01LS05dnBzRjNGTmN2YVJGNDM5WWY4aUgwYWc1bGFJOVJWeWZUVlJnVEt0U2t4RmJvWG5VX19zOE16c2h0VUt6Q3VxMkdNREJpaVYzWmI3M1FXaktsUGVHb3kzRUp3YlNjQUpETFRKMw?oc=5",
+      "domain": "The Pioneer",
+      "source_country": null,
+      "language": "en"
+    },
+    {
       "event_id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTW0xV1VCdTNjUHRLVzBIZ3IwVHdCZnlmUWtkSnRQZFVKMnBCdVRVc21VZVRodVlwR0ZoaWFPMEEzek9xNjNPZk1HU2hta2d2dHlkMklPT3Q3a05HdWZsYUVFek9rRjBNVGNfWENNSzMxMVdsME16LXJsaGktRnljTGtKQkQ0WUxjbTM2QVlWb2stSTJMY1pNd29jMTV4amFXWGdXYl9LenBvRXFqdE5PdmZCLWlHbVE?oc=5",
       "date": "2026-05-22",
       "name": null,
@@ -1804,6 +1826,17 @@
       "title": "Pulwama attack linked terror operative shot at in PoK - Daily Pioneer",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcnJELXRuRlJwWUZuNVEzRi1WNTNkMUhSdE03Y0czeWtET2RjRmlYVDRYbl84Yy1RX0U2MGhJWTVJNkJkWTc2WGw2WTI5bW4zUHZiV0RNbWROTkI3SWx0WkxQODFIc0ltZzhVRzVtLS0zTEtXOUUyckQwOUZxYnRqLWNyLTBCRkJGdGpV0gGaAUFVX3lxTE85RlpqVXlkR3BGOG1HZG1jRWc5VTd0akJMT2hVRUtVUFNVOXBfbUl5ZzJ4T0xMRFpFcUJLb3VEQTBISTNHU2I5ZEhzVjdRYjFRUmFKLTBSb3NncXhZVDBUVGdGRTY5eWZxNWxxSlVvel9SdUJPbG9vYnE3TmdITGhSWUVYVTVtTEdleGZQeHBsVXVnUmgxYnpMM1E?oc=5",
       "domain": "Daily Pioneer",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzh1UDZJbXUxaUlLbXZtLVQxNjJaN2RLM3Aya0RXSWtQVUNCRXdOUkUxMENGaTM4dXdIRU9YWExVTnFySGNCRGVYR1Bod0RGOEo0cXcwUlliYjZWMlVsal9ZZGZtSS1IRXUzcmd6eV9sb2MtYmFZaFk3S0NLX2RTNFJCUnJRb09wb3lpZ9IBmgFBVV95cUxPOUZaalV5ZEdwRjhtR2RtY0VnOVU3dGpCTE9oVUVLVVBTVTlwX21JeWcyeE9MTERaRXFCS291REEwSEkzR1NiOWRIc1Y3UWIxUVJhSi0wUm9zZ3F4WVQwVFRnRkU2OXlmcTVscUpVb3pfUnVCT2xvb2JxN05nSExoUllFWFU1bUxHZXhmUHhwbFV1Z1JoMWJ6TDNR?oc=5",
+      "date": "2026-05-22",
+      "name": null,
+      "location": null,
+      "title": "Pulwama attack linked terror operative shot at in PoK - The Pioneer",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSzh1UDZJbXUxaUlLbXZtLVQxNjJaN2RLM3Aya0RXSWtQVUNCRXdOUkUxMENGaTM4dXdIRU9YWExVTnFySGNCRGVYR1Bod0RGOEo0cXcwUlliYjZWMlVsal9ZZGZtSS1IRXUzcmd6eV9sb2MtYmFZaFk3S0NLX2RTNFJCUnJRb09wb3lpZ9IBmgFBVV95cUxPOUZaalV5ZEdwRjhtR2RtY0VnOVU3dGpCTE9oVUVLVVBTVTlwX21JeWcyeE9MTERaRXFCS291REEwSEkzR1NiOWRIc1Y3UWIxUVJhSi0wUm9zZ3F4WVQwVFRnRkU2OXlmcTVscUpVb3pfUnVCT2xvb2JxN05nSExoUllFWFU1bUxHZXhmUHhwbFV1Z1JoMWJ6TDNR?oc=5",
+      "domain": "The Pioneer",
       "source_country": null,
       "language": "en"
     },
