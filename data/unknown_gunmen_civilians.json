@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -462,6 +462,17 @@
       "title": "21 coal miners killed by unknown gunmen in Pakistan - The Streetjournal",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdkZIWTNZWHRDTC11SUVUQm9Tb0FHU2dZcHpxeXFIeVkxX21KaFNTbmowdGMxVlUwR3pmWndqdmVYeGZQcTd6eTFkY2R4WHpmenc5RFk4OUJ2bWVsRkpETy15ZmxTWnJieEJ0Zzh5LWtPUnFMLWh2OUNidV91ZzBTV2tWWTZwNHdU?oc=5",
       "domain": "The Streetjournal",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1SUTRjNGY5TG9XTV9xMFBUNTYxLVdrUXpUOHJpUzU0NmRMcFJrNUV0dVNWaFlUMXBwbVNjYXVZYWVRcXpCVnNMQ3RFeDNXVGk3VjBEVGNxMWV6b084eExVYnV5dzVsSXBPLXotaTFWUXkyc3RHYVhqZkZMODJoR0ZsdDRhSFpoRkE1SDJOUDBnNFliZVRjMHRnajc?oc=5",
+      "date": "2024-10-11",
+      "name": null,
+      "location": null,
+      "title": "Unidentified gunmen kill at least 21 coal miners in Pakistan - Mehr News Agency",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLW1SUTRjNGY5TG9XTV9xMFBUNTYxLVdrUXpUOHJpUzU0NmRMcFJrNUV0dVNWaFlUMXBwbVNjYXVZYWVRcXpCVnNMQ3RFeDNXVGk3VjBEVGNxMWV6b084eExVYnV5dzVsSXBPLXotaTFWUXkyc3RHYVhqZkZMODJoR0ZsdDRhSFpoRkE1SDJOUDBnNFliZVRjMHRnajc?oc=5",
+      "domain": "Mehr News Agency",
       "source_country": null,
       "language": "en"
     },

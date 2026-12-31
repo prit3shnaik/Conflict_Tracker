@@ -1,7 +1,7 @@
 {
   "description": "News coverage of suspected militants/terrorists killed by unidentified/unknown gunmen in Pakistan, aggregated the same way. Classification is heuristic (headline keyword matching) -- verify before citing.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRGlsWEFWNHplMnNJR0R4Qjk0VUM2bVJGX2huRUdXdTFDNU5adTF4d2lwZS1fNnoyVXNBSmxYWGlUSEZnWkVxQVNPTHJJOE5jRTgzQTJkSVlVbEJELXhvZ2lJUmJIcWZURjU3VGtjb0tFblZta1ZFY3QwMmt2NHBkMlptTld0R2haN3BORTBuUXdKOVByT2NLUHhYcDlXVGdnTE9QMXJNUEdfMHN0SjIxanZnT09CSnE5NHZJV1JGbmpoc3llc2g3QnZPNWNqQzM1VzRrdWtCTU91cVQ4elBz0gHvAUFVX3lxTE9aMzk4bnRXSDlFZVFmZDdNLWhZTnliTUxIbnRXSHo1ZzE3MFE4UEdmLTBTcllqR04xZHhiRGNVRm0xejQyOHF6Q3FoMTNNN3daVEpWcXY3a1YzcWRKOWRrc0ZDVm80OXdGZGYyZWk0aGVoMzBZa2ZIZ1ZVNk5qY1YyaXVyT00tZFBncDV4MEpfVk9fNnVoTllZa3c2V2ZUcDFGODhuV1pRb2FCbWNtNXE0UENubmpzN0QxVkJQQXNqbV9LX2ZzTXlnNl8xam1aT21TLXpja0pFaVZleVdlSHo2TmVGQWF5d1k3V2E1aEV3?oc=5",
@@ -363,6 +363,17 @@
       "title": "High-ranking Pak terrorist shot once again: Here's a list of India's 'most-wanted' targets hit by 'unkown - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQjVkSHI1RnhOVlUzSWk4ZVY3Q09HdG8wWVhURzdZQTJVRTI1MFNpSnBXbTVZSEJpaHZaNVV5OHp1YTFiN3p0c3RodlhVa1ZLUEV3TzdHS3dneDJMRUNRTlNkU1FhRWpIelR4YkUtN2FpZ1JBd3o1WTB5bFdJYXdVWEFpN203VHUzcjJtWng3R2hmVXRGRTJ1NjVJdDEycGo1SDZQcUVnbXhLaXZCVHFrZ1VrS1NLVk93WllJX0NxZHpUZmxaekI1UWgtM1lMWDZ4WjlUcGVCVlRYMFRENEFDYkFaRUFDaFhURFE3dEpURHVPektqY0FhM2x4U2pSMUJTc21IazUtamZlNk1JSlRyVHRxQUpUUU3SAZwCQVVfeXFMTjIwaFloWXRkS1g4djU5M092eXhrV28yMjlwdGpiWG1iQVU2RW92bldWbHhMN3VSTlNUQkxHb21EMGpsemZGdVlGMkFZdWg4Ni16d2o4OEQ1MmRnaFRsbjZrWDNvVFlhb1JSXzdEenRBWFE5NmhwZnN0ejlvbU1mb3NRRlEwbGZ3OFFIQ3VKTEJHSVpTQ1BfSl93RS02M1ZRdEVqR1ljR3hpUlBMOTAyaDhoa0p2SEJWU2VRdG5KYmxmd01ob05PQTJmSGwyRWdjUjVKcVFUQTZSV3pFZHgwRkszbGl0WV80QTVHRTJ6aV8tM3NsRGRzYWYyXzk5LW5fRWtLOUlGVTZabE9SbmlBR3FmRng0aWhUWGk3Ulk?oc=5",
       "domain": "The Economic Times",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkp4WVdhVnFnOU0zb2FoZlp5MzV5WUl2WVpaLVhVTXN5UExFVUVpZlBjVjlWUjRubW9rRmZCMmlPNEVsUkJ5d0pfYy05a29oS3hzeXRfUklvNnRqd3hjWTJJMnJRV0tDUkRuUjBaNkVJY21yVWdRdzJrd1dyZEt0M2YtVkNZUEtWUXR0S3M3WmNkVDlnMGFiNWtfZEJTQ2Q4b042VE1aaXZoXzRwQjhMSWRQUThVY2lwUEE?oc=5",
+      "date": "2026-04-17",
+      "name": null,
+      "location": null,
+      "title": "Who is Amir Hamza? Lashkar co-founder shot at in Lahore and his long trail in terror networks - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkp4WVdhVnFnOU0zb2FoZlp5MzV5WUl2WVpaLVhVTXN5UExFVUVpZlBjVjlWUjRubW9rRmZCMmlPNEVsUkJ5d0pfYy05a29oS3hzeXRfUklvNnRqd3hjWTJJMnJRV0tDUkRuUjBaNkVJY21yVWdRdzJrd1dyZEt0M2YtVkNZUEtWUXR0S3M3WmNkVDlnMGFiNWtfZEJTQ2Q4b042VE1aaXZoXzRwQjhMSWRQUThVY2lwUEE?oc=5",
+      "domain": "The Indian Express",
       "source_country": null,
       "language": "en"
     },
