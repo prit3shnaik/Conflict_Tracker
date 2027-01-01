@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -1793,6 +1793,28 @@
       "title": "Pulwama Attack Mastermind Hamza Burhan Killed by Unknown Gunmen in PoK - The Pioneer",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkhRbmFUSGxlQWFZQXIwYjdXVC1hMm50SDVQQ0J3M0t0bUtaaVBGbTNVWU9OaDh3d2dCbW9vV2FrV2d3bEx3TUJJSjZHSW1XUE1aemxSQWxyMW9MZURPOUtpeHdfcmFiME55ZTBmbGVLczNxajRmQmxOU0JqSTJlTE9PQlBYUUNldWRCek1va3BKVklnU21MckdBdXBUci1mQXQ3YURxNDZYTVXSAbgBQVVfeXFMUHZYQXFieXk3Wk9SR2pnSDZ2d21LcFhac0RpVmRoVlc3dUNHZklKcGd1aVpZbkRjenlwZW5JR0VWTkcwMURiV1dWbUhHNktDZE01LS05dnBzRjNGTmN2YVJGNDM5WWY4aUgwYWc1bGFJOVJWeWZUVlJnVEt0U2t4RmJvWG5VX19zOE16c2h0VUt6Q3VxMkdNREJpaVYzWmI3M1FXaktsUGVHb3kzRUp3YlNjQUpETFRKMw?oc=5",
       "domain": "The Pioneer",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3RDc0txRlAtb2lKZkZhTnQ3azRCLUZORkhFT3NxSzM0VDZXTTJ1eWxkSGVMYjZJbVJpMHBYSDlWZTBTekxoUWt6ZmExNFdmRWJuLTFyaThjZmdPeHF2NXR3S2YteUlIS1FvNWdkcFl4aUw3Q3pkYUN5Ri1WNzRfWlZscXFHRHhfckRCYjUyS0hXX2dpUTBWYVE0YnBINlU3a0drdzZidw?oc=5",
+      "date": "2026-05-21",
+      "name": null,
+      "location": null,
+      "title": "Pulwama plotter Hamza Burhan shot dead by unknown gunmen in PoK - The Shillong Times",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb3RDc0txRlAtb2lKZkZhTnQ3azRCLUZORkhFT3NxSzM0VDZXTTJ1eWxkSGVMYjZJbVJpMHBYSDlWZTBTekxoUWt6ZmExNFdmRWJuLTFyaThjZmdPeHF2NXR3S2YteUlIS1FvNWdkcFl4aUw3Q3pkYUN5Ri1WNzRfWlZscXFHRHhfckRCYjUyS0hXX2dpUTBWYVE0YnBINlU3a0drdzZidw?oc=5",
+      "domain": "The Shillong Times",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODREekN6anhrUnpMbjFwVkh0U1ZGOUUyZjFFUkMxU0gtQTdJQ3Nwbjd2N0JoYWFHLXRqN3JIeGlDSjFmSEZoM0Y3dGJsN05WRktVVTJtQWlTcFA1RllqRGxoT1UxcTBaRW93bjBQYm5JUFpQMGdHWXBrXzNWdUQxdGhmOXhvQVdreVdqbUprRkdKalNiY0pGSWlXOGhIajJ5MVUyYW1uWjltWG9FOWlacVUzMVFMTFpMM3ZLSlJkeW9Hd9IBxwFBVV95cUxNZUxoMWxLMFNHQUZqOUY1UU1qdzZ2M1R2ZmFiSjA5Z0MzaHpUUVYtWkhtZDBqZDZWV2ljRFlMeHJOVUQ4UlVzQ2dNMGhobzNENmRrSUQwOFZ1TG44azFrSERobXJEekpRbjFWWU5pX0xjVHJzdXlyanF4RDBkZmp4dEc5YThxbVVfNkl3ZVBUTzlZSkhFenBiZjlVSVRWMWJfeWZaZ3ppZ2o0SVBjR2lGWHNmOG5JdzBxYXhRRjc5aGxjdVFjZkVj?oc=5",
+      "date": "2026-05-21",
+      "name": null,
+      "location": null,
+      "title": "Who was Hamza Burhan? Pulwama attack mastermind killed by unknown gunmen in POK - DNA India",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODREekN6anhrUnpMbjFwVkh0U1ZGOUUyZjFFUkMxU0gtQTdJQ3Nwbjd2N0JoYWFHLXRqN3JIeGlDSjFmSEZoM0Y3dGJsN05WRktVVTJtQWlTcFA1RllqRGxoT1UxcTBaRW93bjBQYm5JUFpQMGdHWXBrXzNWdUQxdGhmOXhvQVdreVdqbUprRkdKalNiY0pGSWlXOGhIajJ5MVUyYW1uWjltWG9FOWlacVUzMVFMTFpMM3ZLSlJkeW9Hd9IBxwFBVV95cUxNZUxoMWxLMFNHQUZqOUY1UU1qdzZ2M1R2ZmFiSjA5Z0MzaHpUUVYtWkhtZDBqZDZWV2ljRFlMeHJOVUQ4UlVzQ2dNMGhobzNENmRrSUQwOFZ1TG44azFrSERobXJEekpRbjFWWU5pX0xjVHJzdXlyanF4RDBkZmp4dEc5YThxbVVfNkl3ZVBUTzlZSkhFenBiZjlVSVRWMWJfeWZaZ3ppZ2o0SVBjR2lGWHNmOG5JdzBxYXhRRjc5aGxjdVFjZkVj?oc=5",
+      "domain": "DNA India",
       "source_country": null,
       "language": "en"
     },
