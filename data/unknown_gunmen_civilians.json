@@ -1,7 +1,7 @@
 {
   "description": "News coverage of civilians killed by unidentified/unknown gunmen in Pakistan, aggregated from named Pakistani and Indian outlet RSS feeds plus Google News RSS as a supplementary net. Each record is an article, not a verified incident.",
   "source": "Custom RSS aggregator (see scripts/news_client.py SOURCES list)",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "events": [
     {
       "event_id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3NVRyQVNKbmh1bDhBRDQxQXlTWVZTb09RS2RHX25HWWY5UEhxb21tc2lhX09hOVFiSEdtMzhDRDk3Zkh5aG9LNTBhNlI3RkxmY3RMc2RCZHNIYjdJcGpOcTJjR1VrMEs2LWI4?oc=5",
@@ -2541,6 +2541,17 @@
       "title": "Former Afghan Army General Shot Dead by Unknown Gunmen in Pakistan’s Peshawar - KabulNow",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjQyanE2Y2I0TXRDVnpaeTNfblRlYy0wWUJDMDBfb2FZY2JqQlBpVHVsb3UzaGU0WnZjcjB2Sld0TG5nVldJZzE1QnJuU1VUbWFjLUNobXR4SjBxZ2R2M0lnV25FckV6RnhWdHZsYmtrbWY5cmRhVkVzancycXpranU1NkxyUWItZVQ1RG1aNFJzaTJJOVFtbl9rb1NmX09tMUdiV0tnODlCQQ?oc=5",
       "domain": "KabulNow",
+      "source_country": null,
+      "language": "en"
+    },
+    {
+      "event_id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTdsVGtKeHNYWW42T2dsNFZsOHZYSHhfbVdYQXpxX1hJSVRVVE9vVktIVnhSdTNNRnprSjV0WVNnSUZuMGJjNFBkd1pOSzhtWTJyeDIxVGhvai1XWXpnaHpkaDNfaml6cHEtT2dtdFpsTThlQWsybUhhVGNmMFctd2dDcGhaSTJCWXRXaGpoN2Z0V0tPYU1qeDZ5bVM1TExoSTVIX1cyTWtvcW14YkJLbi1WR29wQlhPbDh5WjNmSWZZWXp6S0tYWURuYktSRUc5TmFF0gHTAUFVX3lxTE9NN2xUa0p4c1hZbjZPZ2w0Vmw4dlhIeF9tV1hBenFfWElJVFVUT29WS0hWeFJ1M01GemtKNXRZU2dJRm4wYmM0UGR3Wk5LOG1ZMnJ4MjFUaG9qLVdZemdoemRoM19qaXpwcS1PZ210WmxNOGVBazJtSGFUY2YwVy13Z0NwaFpJMkJZdFdoamg3ZnRXS09hTWp4NnltUzVMTGhJNUhfVzJNa29xbXhiQktuLVZHb3BCWE9sOHlaM2ZJZllZenpLS1hZRG5iS1JFRzlOYUU?oc=5",
+      "date": "2027-01-01",
+      "name": null,
+      "location": null,
+      "title": "Unidentified gunmen kill paramilitary officer in northwest Pakistan - The Week",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTdsVGtKeHNYWW42T2dsNFZsOHZYSHhfbVdYQXpxX1hJSVRVVE9vVktIVnhSdTNNRnprSjV0WVNnSUZuMGJjNFBkd1pOSzhtWTJyeDIxVGhvai1XWXpnaHpkaDNfaml6cHEtT2dtdFpsTThlQWsybUhhVGNmMFctd2dDcGhaSTJCWXRXaGpoN2Z0V0tPYU1qeDZ5bVM1TExoSTVIX1cyTWtvcW14YkJLbi1WR29wQlhPbDh5WjNmSWZZWXp6S0tYWURuYktSRUc5TmFF0gHTAUFVX3lxTE9NN2xUa0p4c1hZbjZPZ2w0Vmw4dlhIeF9tV1hBenFfWElJVFVUT29WS0hWeFJ1M01GemtKNXRZU2dJRm4wYmM0UGR3Wk5LOG1ZMnJ4MjFUaG9qLVdZemdoemRoM19qaXpwcS1PZ210WmxNOGVBazJtSGFUY2YwVy13Z0NwaFpJMkJZdFdoamg3ZnRXS09hTWp4NnltUzVMTGhJNUhfVzJNa29xbXhiQktuLVZHb3BCWE9sOHlaM2ZJZllZenpLS1hZRG5iS1JFRzlOYUU?oc=5",
+      "domain": "The Week",
       "source_country": null,
       "language": "en"
     }
